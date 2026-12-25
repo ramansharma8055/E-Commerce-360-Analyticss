@@ -1,0 +1,1001 @@
+product_id,product_name,category,subcategory,brand,unit_cost,list_price,supplier_id,product_status
+P00001,UrbanWeave Kitchen Appliances Model 0001,Home & Kitchen,Kitchen Appliances,ReadMore,3452.55,4255.32,S027,Active
+P00002,GlowLab Kitchen Appliances Model 0002,Home & Kitchen,Kitchen Appliances,GlowLab,19736.91,26649.14,S068,Active
+P00003,NovaTech Footwear Model 0003,Fashion,Footwear,Aster,3811.29,6377.06,S038,Active
+P00004,UrbanWeave Cycling Model 0004,Sports,Cycling,Aster,5623.12,9657.38,S079,Active
+P00005,CorePlus Bedding Model 0005,Home & Kitchen,Bedding,Everyday,10825.39,17746.59,S001,Active
+P00006,ReadMore Makeup Model 0006,Beauty,Makeup,Everyday,21335.79,37875.41,S080,Discontinued
+P00007,CorePlus Smartphones Model 0007,Electronics,Smartphones,ReadMore,19996.23,32960.03,S060,Active
+P00008,GlowLab Bags Model 0008,Fashion,Bags,Aster,24627.48,33805.53,S048,Active
+P00009,NovaTech Bags Model 0009,Fashion,Bags,FitPeak,13251.95,18443.14,S002,Active
+P00010,Aster Haircare Model 0010,Beauty,Haircare,Aster,17596.11,29182.01,S035,Active
+P00011,ReadMore Footwear Model 0011,Fashion,Footwear,Vivid,3195.6,4100.81,S008,Active
+P00012,FitPeak Sportswear Model 0012,Sports,Sportswear,HomeNest,19544.87,26326.73,S048,Active
+P00013,CorePlus Men Clothing Model 0013,Fashion,Men Clothing,UrbanWeave,20633.61,25015.25,S043,Active
+P00014,NovaTech Outdoor Model 0014,Sports,Outdoor,NovaTech,22034.79,35508.96,S069,Active
+P00015,Aster Cameras Model 0015,Electronics,Cameras,UrbanWeave,15438.66,20936.3,S035,Active
+P00016,ReadMore Sportswear Model 0016,Sports,Sportswear,GlowLab,20447.41,23582.66,S074,Active
+P00017,Vivid Accessories Model 0017,Electronics,Accessories,HomeNest,16952.25,29479.1,S036,Active
+P00018,CorePlus Haircare Model 0018,Beauty,Haircare,FitPeak,12748.73,21709.24,S026,Active
+P00019,Vivid Footwear Model 0019,Fashion,Footwear,GlowLab,22278.37,30364.36,S062,Active
+P00020,NovaTech Bedding Model 0020,Home & Kitchen,Bedding,Aster,7831.85,10862.84,S054,Active
+P00021,GlowLab Education Model 0021,Books,Education,GlowLab,14634.03,19137.75,S013,Active
+P00022,HomeNest Bags Model 0022,fashion,Bags,FitPeak,3874.88,6872.06,S027,Active
+P00023,HomeNest Accessories Model 0023,Electronics,Accessories,CorePlus,19852.84,28240.38,S036,Active
+P00024,GlowLab Personal Care Model 0024,Beauty,Personal Care,HomeNest,18613.6,26235.57,S007,Discontinued
+P00025,Vivid Men Clothing Model 0025,Fashion,Men Clothing,Everyday,11299.79,18799.18,S078,Active
+P00026,FitPeak Furniture Model 0026,Home & Kitchen,Furniture,Everyday,16633.19,18988.38,S060,Active
+P00027,GlowLab Footwear Model 0027,Fashion,Footwear,ReadMore,8908.0,12963.91,S077,Discontinued
+P00028,HomeNest Cycling Model 0028,Sports,Cycling,GlowLab,9457.87,15455.15,S031,Active
+P00029,CorePlus Men Clothing Model 0029,Fashion,Men Clothing,NovaTech,20993.59,38430.85,S004,Active
+P00030,HomeNest Outdoor Model 0030,Sports,Outdoor,Everyday,10965.31,16473.54,S074,Active
+P00031,Vivid Men Clothing Model 0031,Fashion,Men Clothing,Aster,24930.73,29270.04,S047,Active
+P00032,Vivid Audio Model 0032,electronics,Audio,Vivid,13199.27,16042.45,S072,Active
+P00033,Aster Women Clothing Model 0033,Fashion,Women Clothing,HomeNest,12372.3,18292.44,S001,Active
+P00034,Aster Audio Model 0034,Electronics,Audio,GlowLab,4270.1,7779.02,S028,Active
+P00035,NovaTech Home Decor Model 0035,Home & Kitchen,Home Decor,HomeNest,17511.67,31124.21,S044,Active
+P00036,Everyday Kitchen Appliances Model 0036,Home & Kitchen,Kitchen Appliances,UrbanWeave,9280.79,12946.42,S044,Active
+P00037,CorePlus Laptops Model 0037,Electronics,Laptops,UrbanWeave,15266.39,20902.43,S036,Active
+P00038,ReadMore Fitness Model 0038,Sports,Fitness,Everyday,5372.94,8227.02,S025,Active
+P00039,FitPeak Education Model 0039,Books,Education,HomeNest,16754.74,25886.01,S005,Active
+P00040,GlowLab Bedding Model 0040,Home & Kitchen,Bedding,Aster,4450.75,7325.75,S004,Active
+P00041,Vivid Education Model 0041,Books,Education,FitPeak,4770.91,8775.55,S060,Active
+P00042,HomeNest Cookware Model 0042,Home & Kitchen,Cookware,ReadMore,15632.65,24018.13,S037,Active
+P00043,Aster Bedding Model 0043,Home & Kitchen,Bedding,CorePlus,376.21,482.03,S076,Discontinued
+P00044,CorePlus Makeup Model 0044,Beauty,Makeup,Vivid,22712.65,32856.87,S034,Active
+P00045,ReadMore Fragrance Model 0045,Beauty,Fragrance,Vivid,10752.83,19665.32,S045,Active
+P00046,UrbanWeave Cookware Model 0046,Home & Kitchen,Cookware,Everyday,13367.62,20550.82,S078,Active
+P00047,Everyday Watches Model 0047,fashion,Watches,NovaTech,10887.79,14274.85,S062,Discontinued
+P00048,HomeNest Bedding Model 0048,home & kitchen,Bedding,GlowLab,2262.38,3946.67,S066,Active
+P00049,ReadMore Fiction Model 0049,Books,Fiction,HomeNest,9044.27,10859.67,S015,Active
+P00050,Aster Fragrance Model 0050,Beauty,Fragrance,Vivid,8666.25,15291.91,S020,Active
+P00051,NovaTech Bags Model 0051,Fashion,Bags,NovaTech,10173.77,15560.37,S064,Active
+P00052,ReadMore Smartphones Model 0052,Electronics,Smartphones,Vivid,19553.13,24620.1,S020,Active
+P00053,ReadMore Audio Model 0053,Electronics,Audio,Aster,2674.79,3775.19,S017,Active
+P00054,NovaTech Stationery Model 0054,Books,Stationery,HomeNest,8036.13,12067.28,S045,Active
+P00055,NovaTech Cookware Model 0055,Home & Kitchen,Cookware,ReadMore,22034.26,37104.14,S077,Active
+P00056,FitPeak Watches Model 0056,Fashion,Watches,Everyday,18056.24,27443.55,S011,Active
+P00057,Aster Fiction Model 0057,Books,Fiction,NovaTech,22422.99,41052.32,S036,Discontinued
+P00058,FitPeak Haircare Model 0058,Beauty,Haircare,,5153.07,9231.53,S059,Active
+P00059,GlowLab Fiction Model 0059,books,Fiction,ReadMore,11216.72,15206.78,S052,Active
+P00060,GlowLab Sportswear Model 0060,Sports,Sportswear,UrbanWeave,24640.95,30563.99,S031,Active
+P00061,FitPeak Women Clothing Model 0061,Fashion,Women Clothing,UrbanWeave,13140.69,22208.62,S047,Active
+P00062,NovaTech Sportswear Model 0062,Sports,Sportswear,CorePlus,6325.94,7457.8,S002,Active
+P00063,CorePlus Personal Care Model 0063,Beauty,Personal Care,HomeNest,8089.78,13613.26,S026,Active
+P00064,GlowLab Fragrance Model 0064,Beauty,Fragrance,Vivid,16832.88,29882.53,S060,Discontinued
+P00065,Aster Watches Model 0065,Fashion,Watches,GlowLab,12610.82,19173.41,S005,Active
+P00066,NovaTech Kitchen Appliances Model 0066,Home & Kitchen,Kitchen Appliances,UrbanWeave,14318.67,24460.52,S009,Active
+P00067,Vivid Furniture Model 0067,Home & Kitchen,Furniture,GlowLab,21547.97,37916.13,S070,Active
+P00068,UrbanWeave Accessories Model 0068,Sports,Accessories,FitPeak,10991.66,14593.46,S067,Active
+P00069,FitPeak Makeup Model 0069,Beauty,Makeup,Everyday,20951.17,24773.79,S062,Active
+P00070,Vivid Laptops Model 0070,Electronics,Laptops,HomeNest,23487.34,42732.13,S054,Active
+P00071,ReadMore Men Clothing Model 0071,Fashion,Men Clothing,Everyday,470.39,693.63,S026,Active
+P00072,HomeNest Education Model 0072,Books,Education,UrbanWeave,20671.96,36607.72,S019,Active
+P00073,UrbanWeave Smartphones Model 0073,Electronics,Smartphones,Everyday,13153.16,19581.64,S027,Active
+P00074,GlowLab Cookware Model 0074,Home & Kitchen,Cookware,FitPeak,13472.43,15123.82,S024,Active
+P00075,Everyday Cameras Model 0075,Electronics,Cameras,Aster,21173.16,29700.92,S014,Active
+P00076,FitPeak Cycling Model 0076,Sports,Cycling,CorePlus,5266.53,7736.14,S015,Active
+P00077,Aster Home Decor Model 0077,Home & Kitchen,Home Decor,Everyday,12825.85,19029.87,S055,Active
+P00078,Everyday Men Clothing Model 0078,Fashion,Men Clothing,FitPeak,23807.23,41542.13,S052,Active
+P00079,HomeNest Footwear Model 0079,Fashion,Footwear,NovaTech,4450.88,5035.5,S070,Active
+P00080,Aster Fragrance Model 0080,beauty,Fragrance,ReadMore,7021.26,12737.99,S037,Active
+P00081,FitPeak Audio Model 0081,Electronics,Audio,GlowLab,2621.78,3285.83,S028,Active
+P00082,UrbanWeave Laptops Model 0082,Electronics,Laptops,Vivid,13815.83,23149.02,S029,Active
+P00083,CorePlus Makeup Model 0083,Beauty,Makeup,CorePlus,19608.19,23276.09,S017,Active
+P00084,ReadMore Makeup Model 0084,Beauty,Makeup,NovaTech,17103.74,22304.74,S071,Active
+P00085,FitPeak Men Clothing Model 0085,Fashion,Men Clothing,Vivid,9095.61,12957.17,S019,Active
+P00086,FitPeak Fragrance Model 0086,Beauty,Fragrance,UrbanWeave,8263.84,14818.31,S042,Active
+P00087,GlowLab Footwear Model 0087,Fashion,Footwear,Everyday,15650.63,18801.43,S057,Active
+P00088,CorePlus Accessories Model 0088,Electronics,Accessories,Aster,23895.46,37357.37,S036,Active
+P00089,Everyday Footwear Model 0089,Fashion,Footwear,ReadMore,22940.32,29939.13,S029,Active
+P00090,Aster Kitchen Appliances Model 0090,Home & Kitchen,Kitchen Appliances,NovaTech,15154.03,26825.61,S013,Active
+P00091,Aster Kitchen Appliances Model 0091,Home & Kitchen,Kitchen Appliances,UrbanWeave,17835.88,21133.21,S002,Active
+P00092,UrbanWeave Outdoor Model 0092,Sports,Outdoor,Everyday,20746.31,32525.14,S007,Active
+P00093,Aster Fitness Model 0093,sports,Fitness,HomeNest,6073.7,10462.68,S002,Active
+P00094,HomeNest Skincare Model 0094,Beauty,Skincare,NovaTech,17432.05,19905.45,S058,Active
+P00095,Everyday Watches Model 0095,Fashion,Watches,NovaTech,3561.93,6019.18,S001,Active
+P00096,GlowLab Accessories Model 0096,Sports,Accessories,ReadMore,24168.93,30320.13,S079,Active
+P00097,FitPeak Men Clothing Model 0097,Fashion,Men Clothing,Vivid,11934.16,20510.28,S051,Active
+P00098,NovaTech Haircare Model 0098,Beauty,Haircare,UrbanWeave,13960.98,17069.98,S013,Active
+P00099,NovaTech Skincare Model 0099,Beauty,Skincare,NovaTech,19133.27,23900.46,S052,Active
+P00100,HomeNest Furniture Model 0100,Home & Kitchen,Furniture,GlowLab,18320.63,28989.52,S030,Discontinued
+P00101,FitPeak Makeup Model 0101,Beauty,Makeup,UrbanWeave,8086.3,13902.44,S013,Active
+P00102,Aster Outdoor Model 0102,Sports,Outdoor,NovaTech,3472.67,5072.56,S003,Active
+P00103,NovaTech Accessories Model 0103,Sports,Accessories,NovaTech,2911.86,5083.26,S074,Active
+P00104,CorePlus Cameras Model 0104,electronics,Cameras,NovaTech,20876.71,30409.88,S010,Active
+P00105,FitPeak Audio Model 0105,Electronics,Audio,Aster,331.24,546.61,S062,Discontinued
+P00106,NovaTech Skincare Model 0106,Beauty,Skincare,NovaTech,12703.96,15014.8,S059,Active
+P00107,ReadMore Fitness Model 0107,Sports,Fitness,HomeNest,24481.66,37210.64,S012,Active
+P00108,NovaTech Smartphones Model 0108,Electronics,Smartphones,ReadMore,17659.62,29112.37,S018,Active
+P00109,NovaTech Personal Care Model 0109,Beauty,Personal Care,GlowLab,24386.33,37866.11,S022,Active
+P00110,FitPeak Non-fiction Model 0110,Books,Non-fiction,UrbanWeave,1804.65,2235.0,S077,Active
+P00111,NovaTech Smartphones Model 0111,Electronics,Smartphones,UrbanWeave,4238.58,6930.28,S001,Active
+P00112,Everyday Non-fiction Model 0112,books,Non-fiction,ReadMore,22390.9,32778.73,S046,Active
+P00113,NovaTech Furniture Model 0113,Home & Kitchen,Furniture,HomeNest,15166.93,19082.84,S032,Active
+P00114,Vivid Kitchen Appliances Model 0114,Home & Kitchen,Kitchen Appliances,NovaTech,2586.27,4222.32,S001,Active
+P00115,NovaTech Accessories Model 0115,Electronics,Accessories,Everyday,15961.12,29281.24,S015,Active
+P00116,NovaTech Fitness Model 0116,Sports,Fitness,HomeNest,23531.74,41447.02,S017,Active
+P00117,CorePlus Cameras Model 0117,Electronics,Cameras,FitPeak,10242.38,18366.46,S077,Active
+P00118,Aster Makeup Model 0118,Beauty,Makeup,Everyday,23768.4,43478.12,S012,Active
+P00119,HomeNest Furniture Model 0119,Home & Kitchen,Furniture,FitPeak,7597.01,9261.78,S012,Active
+P00120,Everyday Skincare Model 0120,Beauty,Skincare,HomeNest,804.02,1445.74,S032,Active
+P00121,NovaTech Skincare Model 0121,Beauty,Skincare,HomeNest,19208.42,25492.79,S059,Active
+P00122,Vivid Cookware Model 0122,Home & Kitchen,Cookware,NovaTech,10734.82,13860.41,S071,Active
+P00123,UrbanWeave Furniture Model 0123,Home & Kitchen,Furniture,Vivid,13039.22,18242.13,S039,Active
+P00124,CorePlus Accessories Model 0124,Sports,Accessories,UrbanWeave,10769.2,18225.51,S023,Active
+P00125,NovaTech Stationery Model 0125,Books,Stationery,Everyday,22617.62,27692.41,S033,Active
+P00126,Everyday Fragrance Model 0126,beauty,Fragrance,UrbanWeave,15365.75,24811.95,S034,Active
+P00127,GlowLab Fiction Model 0127,Books,Fiction,NovaTech,17783.62,26106.28,S065,Discontinued
+P00128,Aster Bedding Model 0128,Home & Kitchen,Bedding,ReadMore,20944.61,32518.84,S053,Active
+P00129,UrbanWeave Personal Care Model 0129,Beauty,Personal Care,ReadMore,3602.81,5819.59,S014,Active
+P00130,Vivid Cycling Model 0130,Sports,Cycling,NovaTech,2274.28,3978.77,S065,Active
+P00131,GlowLab Footwear Model 0131,Fashion,Footwear,Everyday,21151.88,38863.07,S040,Active
+P00132,FitPeak Audio Model 0132,Electronics,Audio,NovaTech,20033.36,26269.84,S008,Active
+P00133,Everyday Smartphones Model 0133,Electronics,Smartphones,ReadMore,21461.69,32632.8,S007,Active
+P00134,NovaTech Cameras Model 0134,Electronics,Cameras,Everyday,6920.04,10725.23,S040,Active
+P00135,HomeNest Smartphones Model 0135,Electronics,Smartphones,ReadMore,4892.24,6211.5,S012,Active
+P00136,Vivid Women Clothing Model 0136,Fashion,Women Clothing,Aster,21738.43,29300.13,S024,Active
+P00137,CorePlus Non-fiction Model 0137,Books,Non-fiction,Aster,15732.27,19057.66,S071,Active
+P00138,Everyday Kitchen Appliances Model 0138,Home & Kitchen,Kitchen Appliances,CorePlus,11241.01,12833.05,S019,Active
+P00139,ReadMore Cookware Model 0139,Home & Kitchen,Cookware,Aster,207.17,288.42,S062,Active
+P00140,GlowLab Outdoor Model 0140,Sports,Outdoor,Aster,9973.83,13550.92,S073,Active
+P00141,Vivid Cameras Model 0141,electronics,Cameras,FitPeak,11300.96,15362.01,S060,Active
+P00142,NovaTech Bags Model 0142,Fashion,Bags,UrbanWeave,19361.91,29257.33,S022,Active
+P00143,Everyday Non-fiction Model 0143,Books,Non-fiction,FitPeak,22775.64,27450.42,S054,Active
+P00144,CorePlus Women Clothing Model 0144,Fashion,Women Clothing,GlowLab,15789.36,26353.66,S001,Active
+P00145,HomeNest Men Clothing Model 0145,Fashion,Men Clothing,NovaTech,2072.1,2954.36,S016,Active
+P00146,FitPeak Footwear Model 0146,Fashion,Footwear,Everyday,24531.99,31832.03,S049,Active
+P00147,CorePlus Makeup Model 0147,Beauty,Makeup,Vivid,992.81,1177.8,S044,Active
+P00148,GlowLab Laptops Model 0148,Electronics,Laptops,Aster,10806.53,18947.62,S024,Active
+P00149,UrbanWeave Sportswear Model 0149,Sports,Sportswear,GlowLab,16927.43,29251.75,S001,Active
+P00150,ReadMore Children Model 0150,Books,Children,CorePlus,6061.02,9760.35,S043,Active
+P00151,HomeNest Accessories Model 0151,Electronics,Accessories,UrbanWeave,24863.35,43675.06,S013,Active
+P00152,Aster Watches Model 0152,Fashion,Watches,NovaTech,22301.91,25019.97,S052,Active
+P00153,NovaTech Home Decor Model 0153,Home & Kitchen,Home Decor,Everyday,19973.88,28591.16,S053,Active
+P00154,FitPeak Footwear Model 0154,Fashion,Footwear,ReadMore,7128.23,11953.61,S052,Active
+P00155,UrbanWeave Men Clothing Model 0155,Fashion,Men Clothing,FitPeak,14726.47,18865.83,S078,Active
+P00156,Vivid Sportswear Model 0156,sports,Sportswear,Vivid,10259.94,17269.44,S035,Active
+P00157,Aster Home Decor Model 0157,Home & Kitchen,Home Decor,UrbanWeave,5721.48,8660.82,S019,Active
+P00158,Everyday Makeup Model 0158,Beauty,Makeup,Vivid,10484.57,16182.48,S009,Active
+P00159,Everyday Audio Model 0159,Electronics,Audio,ReadMore,3229.57,5697.5,S008,Active
+P00160,Aster Children Model 0160,books,Children,CorePlus,10969.17,15217.56,S020,Active
+P00161,Aster Haircare Model 0161,Beauty,Haircare,Vivid,20082.93,24656.52,S037,Active
+P00162,ReadMore Watches Model 0162,Fashion,Watches,ReadMore,16703.91,26891.73,S075,Active
+P00163,UrbanWeave Bags Model 0163,fashion,Bags,GlowLab,4546.53,7739.96,S055,Active
+P00164,Vivid Men Clothing Model 0164,Fashion,Men Clothing,Everyday,19192.17,30014.68,S071,Active
+P00165,HomeNest Personal Care Model 0165,Beauty,Personal Care,GlowLab,22529.58,36534.34,S023,Active
+P00166,Vivid Outdoor Model 0166,Sports,Outdoor,ReadMore,22091.61,33181.63,S024,Active
+P00167,ReadMore Fiction Model 0167,Books,Fiction,NovaTech,4345.56,5843.47,S013,Active
+P00168,Aster Furniture Model 0168,Home & Kitchen,Furniture,ReadMore,6467.71,7265.65,S012,Active
+P00169,FitPeak Outdoor Model 0169,Sports,Outdoor,CorePlus,17039.01,28288.0,S007,Active
+P00170,ReadMore Skincare Model 0170,Beauty,Skincare,NovaTech,19448.34,29730.1,S070,Active
+P00171,ReadMore Skincare Model 0171,Beauty,Skincare,FitPeak,7822.92,14341.75,S044,Active
+P00172,CorePlus Cycling Model 0172,Sports,Cycling,Everyday,17636.64,25592.78,S039,Active
+P00173,NovaTech Laptops Model 0173,Electronics,Laptops,UrbanWeave,24050.48,36800.49,S065,Active
+P00174,Everyday Sportswear Model 0174,sports,Sportswear,UrbanWeave,12447.43,21628.07,S046,Discontinued
+P00175,HomeNest Women Clothing Model 0175,Fashion,Women Clothing,CorePlus,1575.72,2316.23,S056,Active
+P00176,Aster Men Clothing Model 0176,Fashion,Men Clothing,GlowLab,12631.94,20935.78,S080,Active
+P00177,Vivid Fragrance Model 0177,Beauty,Fragrance,NovaTech,4132.72,6713.18,S046,Active
+P00178,NovaTech Education Model 0178,Books,Education,Vivid,9082.25,13912.59,S057,Active
+P00179,Aster Smartphones Model 0179,Electronics,Smartphones,ReadMore,1264.88,1660.78,S077,Discontinued
+P00180,Aster Education Model 0180,Books,Education,Aster,22936.72,36205.1,S022,Active
+P00181,Aster Non-fiction Model 0181,Books,Non-fiction,Vivid,5933.36,8003.34,S025,Active
+P00182,ReadMore Furniture Model 0182,Home & Kitchen,Furniture,Aster,21517.27,36544.76,S004,Active
+P00183,Everyday Outdoor Model 0183,Sports,Outdoor,FitPeak,9704.39,14009.23,S068,Active
+P00184,NovaTech Outdoor Model 0184,Sports,Outdoor,ReadMore,19732.8,32626.13,S074,Active
+P00185,ReadMore Bedding Model 0185,Home & Kitchen,Bedding,HomeNest,15662.37,18784.92,S024,Active
+P00186,HomeNest Makeup Model 0186,Beauty,Makeup,ReadMore,16588.02,22949.91,S063,Active
+P00187,Vivid Stationery Model 0187,Books,Stationery,CorePlus,19207.17,27254.38,S071,Active
+P00188,ReadMore Audio Model 0188,Electronics,Audio,GlowLab,8624.17,10466.97,S038,Active
+P00189,HomeNest Makeup Model 0189,Beauty,Makeup,FitPeak,2445.02,3691.93,S039,Active
+P00190,NovaTech Home Decor Model 0190,Home & Kitchen,Home Decor,NovaTech,9727.46,11962.14,S068,Active
+P00191,GlowLab Smartphones Model 0191,Electronics,Smartphones,CorePlus,11090.25,12996.56,S075,Active
+P00192,Everyday Accessories Model 0192,Electronics,Accessories,Vivid,17682.41,32382.08,S073,Active
+P00193,NovaTech Skincare Model 0193,Beauty,Skincare,CorePlus,6952.31,11249.65,S008,Active
+P00194,UrbanWeave Stationery Model 0194,Books,Stationery,ReadMore,13076.2,15826.06,S035,Active
+P00195,Everyday Outdoor Model 0195,sports,Outdoor,NovaTech,19239.0,29279.41,S054,Active
+P00196,CorePlus Furniture Model 0196,Home & Kitchen,Furniture,CorePlus,1642.53,2286.7,S075,Active
+P00197,Vivid Watches Model 0197,Fashion,Watches,Vivid,3070.14,3788.27,S040,Active
+P00198,HomeNest Sportswear Model 0198,Sports,Sportswear,CorePlus,24039.56,33065.53,S074,Discontinued
+P00199,ReadMore Fitness Model 0199,Sports,Fitness,HomeNest,2801.69,4428.1,S031,Active
+P00200,Everyday Kitchen Appliances Model 0200,home & kitchen,Kitchen Appliances,ReadMore,774.91,1173.86,S015,Active
+P00201,HomeNest Home Decor Model 0201,Home & Kitchen,Home Decor,Everyday,3932.06,6405.47,S033,Active
+P00202,UrbanWeave Bedding Model 0202,Home & Kitchen,Bedding,Aster,24114.83,32324.21,S077,Active
+P00203,GlowLab Watches Model 0203,Fashion,Watches,Vivid,6428.34,8313.8,S060,Active
+P00204,NovaTech Smartphones Model 0204,electronics,Smartphones,Aster,10073.43,17453.57,S015,Active
+P00205,UrbanWeave Stationery Model 0205,Books,Stationery,ReadMore,24556.78,36021.45,S052,Discontinued
+P00206,FitPeak Fragrance Model 0206,Beauty,Fragrance,Vivid,21775.23,25765.05,S003,Active
+P00207,Vivid Cookware Model 0207,Home & Kitchen,Cookware,Everyday,19934.15,36850.25,S008,Active
+P00208,NovaTech Bags Model 0208,Fashion,Bags,GlowLab,10343.25,15650.28,S014,Active
+P00209,UrbanWeave Fiction Model 0209,books,Fiction,Everyday,13087.85,20590.03,S039,Active
+P00210,NovaTech Kitchen Appliances Model 0210,Home & Kitchen,Kitchen Appliances,GlowLab,21728.11,29383.73,S028,Active
+P00211,Vivid Outdoor Model 0211,Sports,Outdoor,NovaTech,5670.27,7814.25,S047,Active
+P00212,Vivid Non-fiction Model 0212,Books,Non-fiction,FitPeak,23856.35,36919.54,S055,Discontinued
+P00213,Aster Watches Model 0213,Fashion,Watches,,12624.02,19944.03,S023,Active
+P00214,HomeNest Women Clothing Model 0214,Fashion,Women Clothing,Aster,12318.87,16759.49,S045,Active
+P00215,CorePlus Education Model 0215,Books,Education,FitPeak,11457.91,17310.74,S014,Active
+P00216,Everyday Education Model 0216,Books,Education,ReadMore,6372.63,11733.41,S033,Active
+P00217,GlowLab Audio Model 0217,Electronics,Audio,NovaTech,11416.2,15080.17,S029,Active
+P00218,NovaTech Stationery Model 0218,Books,Stationery,Aster,16251.36,18284.81,S018,Active
+P00219,Vivid Kitchen Appliances Model 0219,Home & Kitchen,Kitchen Appliances,NovaTech,4379.33,7714.53,S013,Active
+P00220,Vivid Laptops Model 0220,Electronics,Laptops,ReadMore,24567.6,44957.33,S022,Active
+P00221,Everyday Cameras Model 0221,Electronics,Cameras,Vivid,18921.65,32713.7,S042,Active
+P00222,Vivid Accessories Model 0222,Sports,Accessories,GlowLab,17530.94,20813.7,S037,Active
+P00223,CorePlus Cameras Model 0223,Electronics,Cameras,CorePlus,813.97,949.95,S077,Active
+P00224,CorePlus Watches Model 0224,Fashion,Watches,ReadMore,7876.56,12870.25,S029,Discontinued
+P00225,Everyday Cookware Model 0225,Home & Kitchen,Cookware,Everyday,7194.35,10373.72,S014,Active
+P00226,Everyday Furniture Model 0226,Home & Kitchen,Furniture,Everyday,2108.08,3628.06,S039,Active
+P00227,ReadMore Fitness Model 0227,Sports,Fitness,Vivid,21236.72,26182.65,S036,Active
+P00228,Everyday Women Clothing Model 0228,Fashion,Women Clothing,Aster,16591.39,22706.35,S071,Active
+P00229,GlowLab Education Model 0229,Books,Education,Everyday,15631.56,26885.3,S078,Active
+P00230,CorePlus Footwear Model 0230,Fashion,Footwear,Aster,18046.12,24556.36,S010,Active
+P00231,CorePlus Fragrance Model 0231,Beauty,Fragrance,HomeNest,20654.96,36542.88,S005,Active
+P00232,UrbanWeave Bags Model 0232,Fashion,Bags,CorePlus,24881.44,44594.97,S045,Active
+P00233,HomeNest Makeup Model 0233,Beauty,Makeup,CorePlus,1777.61,2249.6,S045,Discontinued
+P00234,NovaTech Fragrance Model 0234,Beauty,Fragrance,Everyday,2490.84,3002.81,S053,Active
+P00235,CorePlus Children Model 0235,Books,Children,UrbanWeave,20814.24,24710.51,S003,Active
+P00236,Vivid Smartphones Model 0236,electronics,Smartphones,CorePlus,181.95,275.72,S075,Active
+P00237,GlowLab Smartphones Model 0237,Electronics,Smartphones,NovaTech,22766.41,25717.14,S007,Active
+P00238,NovaTech Cookware Model 0238,Home & Kitchen,Cookware,HomeNest,6176.63,9451.66,S075,Active
+P00239,GlowLab Accessories Model 0239,Sports,Accessories,Aster,20524.04,30700.89,S011,Active
+P00240,Vivid Laptops Model 0240,Electronics,Laptops,Everyday,15247.49,25005.8,S076,Active
+P00241,Vivid Watches Model 0241,fashion,Watches,FitPeak,9603.67,16523.07,S030,Active
+P00242,UrbanWeave Accessories Model 0242,Electronics,,Everyday,12080.0,17398.88,S010,Active
+P00243,Vivid Cookware Model 0243,Home & Kitchen,Cookware,Vivid,19582.58,23836.37,S005,Active
+P00244,HomeNest Audio Model 0244,Electronics,Audio,NovaTech,2198.39,3567.85,S055,Active
+P00245,CorePlus Cycling Model 0245,sports,Cycling,GlowLab,11509.75,14071.66,S011,Active
+P00246,Everyday Accessories Model 0246,Electronics,Accessories,UrbanWeave,23413.08,41820.18,S033,Active
+P00247,Aster Sportswear Model 0247,Sports,Sportswear,HomeNest,201.34,336.07,S080,Active
+P00248,Everyday Audio Model 0248,Electronics,Audio,NovaTech,16918.8,19535.77,S030,Active
+P00249,Vivid Watches Model 0249,Fashion,Watches,ReadMore,7617.17,8771.61,S062,Active
+P00250,GlowLab Skincare Model 0250,Beauty,Skincare,Aster,2268.45,4164.75,S029,Active
+P00251,NovaTech Furniture Model 0251,Home & Kitchen,Furniture,GlowLab,19243.98,24511.84,S056,Active
+P00252,NovaTech Haircare Model 0252,Beauty,Haircare,NovaTech,22376.69,33804.51,S033,Active
+P00253,Aster Fiction Model 0253,Books,Fiction,UrbanWeave,8001.62,13630.88,S059,Active
+P00254,ReadMore Watches Model 0254,Fashion,Watches,HomeNest,24278.43,35940.42,S063,Active
+P00255,ReadMore Smartphones Model 0255,Electronics,Smartphones,Aster,21169.28,33840.78,S044,Active
+P00256,NovaTech Bags Model 0256,Fashion,Bags,FitPeak,9436.8,11697.14,S029,Active
+P00257,CorePlus Cameras Model 0257,Electronics,Cameras,GlowLab,22694.45,27060.24,S022,Active
+P00258,Aster Sportswear Model 0258,Sports,Sportswear,Everyday,17898.8,20233.29,S023,Active
+P00259,HomeNest Fiction Model 0259,Books,Fiction,NovaTech,18816.64,26340.14,S039,Discontinued
+P00260,GlowLab Men Clothing Model 0260,Fashion,Men Clothing,HomeNest,10905.51,14975.42,S065,Active
+P00261,CorePlus Bags Model 0261,Fashion,Bags,ReadMore,2592.54,3130.86,S057,Active
+P00262,ReadMore Home Decor Model 0262,Home & Kitchen,Home Decor,HomeNest,13030.53,15145.1,S024,Active
+P00263,FitPeak Skincare Model 0263,Beauty,Skincare,UrbanWeave,15128.51,24233.38,S046,Active
+P00264,Vivid Cameras Model 0264,Electronics,Cameras,FitPeak,20024.28,32433.61,S016,Active
+P00265,CorePlus Makeup Model 0265,Beauty,Makeup,UrbanWeave,6703.92,9057.92,S054,Active
+P00266,NovaTech Sportswear Model 0266,Sports,Sportswear,Aster,16772.36,28651.27,S016,Active
+P00267,GlowLab Bags Model 0267,Fashion,Bags,FitPeak,20646.4,33854.09,S015,Active
+P00268,Aster Footwear Model 0268,fashion,Footwear,HomeNest,1795.12,2732.52,S033,Discontinued
+P00269,HomeNest Personal Care Model 0269,Beauty,Personal Care,UrbanWeave,22944.64,27889.15,S064,Discontinued
+P00270,Vivid Smartphones Model 0270,Electronics,Smartphones,UrbanWeave,21385.72,35413.4,S016,Active
+P00271,Vivid Furniture Model 0271,Home & Kitchen,Furniture,HomeNest,9003.67,15616.74,S013,Active
+P00272,GlowLab Accessories Model 0272,Sports,Accessories,CorePlus,18968.36,30364.56,S034,Active
+P00273,FitPeak Fragrance Model 0273,Beauty,Fragrance,ReadMore,18406.96,30281.02,S049,Active
+P00274,GlowLab Bags Model 0274,Fashion,Bags,Vivid,24313.72,43819.16,S039,Active
+P00275,Everyday Audio Model 0275,Electronics,Audio,Vivid,2692.43,4804.19,S024,Active
+P00276,CorePlus Personal Care Model 0276,Beauty,Personal Care,HomeNest,4404.67,6031.09,S014,Active
+P00277,FitPeak Men Clothing Model 0277,Fashion,Men Clothing,Everyday,15514.2,20246.54,S004,Active
+P00278,CorePlus Audio Model 0278,Electronics,Audio,FitPeak,10169.34,17051.38,S074,Active
+P00279,Everyday Cycling Model 0279,Sports,Cycling,CorePlus,3532.35,5560.33,S012,Active
+P00280,Vivid Education Model 0280,books,Education,CorePlus,24960.42,42683.23,S060,Discontinued
+P00281,CorePlus Smartphones Model 0281,Electronics,Smartphones,Aster,5710.98,8631.99,S037,Active
+P00282,HomeNest Accessories Model 0282,Electronics,Accessories,CorePlus,15910.28,26603.92,S074,Active
+P00283,GlowLab Fitness Model 0283,Sports,Fitness,CorePlus,13565.35,23851.34,S078,Active
+P00284,HomeNest Non-fiction Model 0284,Books,Non-fiction,FitPeak,16750.2,22662.88,S080,Active
+P00285,HomeNest Furniture Model 0285,Home & Kitchen,Furniture,ReadMore,14920.69,21693.47,S045,Active
+P00286,Aster Cookware Model 0286,Home & Kitchen,Cookware,Everyday,5068.72,7038.24,S069,Active
+P00287,ReadMore Bedding Model 0287,Home & Kitchen,Bedding,ReadMore,9754.19,12382.54,S043,Active
+P00288,UrbanWeave Cookware Model 0288,Home & Kitchen,Cookware,Everyday,22560.15,26145.72,S060,Active
+P00289,Everyday Bedding Model 0289,Home & Kitchen,Bedding,Everyday,12178.15,16939.77,S017,Active
+P00290,ReadMore Watches Model 0290,Fashion,Watches,NovaTech,22939.09,25718.75,S040,Active
+P00291,FitPeak Stationery Model 0291,Books,Stationery,CorePlus,13920.27,24524.45,S079,Discontinued
+P00292,Vivid Education Model 0292,Books,Education,ReadMore,5676.78,10332.5,S080,Discontinued
+P00293,ReadMore Sportswear Model 0293,Sports,Sportswear,CorePlus,23586.11,28956.39,S033,Active
+P00294,UrbanWeave Audio Model 0294,Electronics,Audio,GlowLab,19603.37,34180.76,S025,Active
+P00295,GlowLab Laptops Model 0295,Electronics,Laptops,FitPeak,22871.31,32048.94,S034,Active
+P00296,FitPeak Haircare Model 0296,Beauty,Haircare,CorePlus,13392.99,23332.3,S078,Active
+P00297,Aster Smartphones Model 0297,Electronics,,CorePlus,6016.98,10692.4,S018,Active
+P00298,Everyday Cycling Model 0298,Sports,Cycling,Vivid,19385.43,26900.44,S017,Active
+P00299,FitPeak Cookware Model 0299,Home & Kitchen,Cookware,HomeNest,17676.03,23693.68,S028,Active
+P00300,UrbanWeave Audio Model 0300,Electronics,Audio,UrbanWeave,1702.59,1973.19,S054,Active
+P00301,NovaTech Accessories Model 0301,Sports,Accessories,ReadMore,4629.14,6894.15,S066,Active
+P00302,ReadMore Accessories Model 0302,Electronics,Accessories,GlowLab,4678.11,6527.44,S040,Active
+P00303,UrbanWeave Home Decor Model 0303,Home & Kitchen,Home Decor,FitPeak,24692.12,33807.5,S029,Active
+P00304,ReadMore Footwear Model 0304,Fashion,Footwear,GlowLab,22138.68,34080.41,S078,Active
+P00305,CorePlus Skincare Model 0305,Beauty,Skincare,NovaTech,15401.65,18093.74,S006,Active
+P00306,UrbanWeave Fragrance Model 0306,Beauty,Fragrance,Vivid,18555.22,32615.05,S069,Active
+P00307,Aster Cameras Model 0307,Electronics,Cameras,HomeNest,3100.01,3922.7,S011,Active
+P00308,HomeNest Laptops Model 0308,Electronics,Laptops,NovaTech,3965.18,4907.03,S039,Discontinued
+P00309,HomeNest Cameras Model 0309,Electronics,Cameras,ReadMore,8135.26,12746.82,S034,Discontinued
+P00310,Aster Bedding Model 0310,Home & Kitchen,Bedding,CorePlus,7884.04,14258.18,S028,Active
+P00311,UrbanWeave Personal Care Model 0311,Beauty,Personal Care,ReadMore,7172.0,10885.37,S009,Active
+P00312,Aster Women Clothing Model 0312,Fashion,Women Clothing,,22292.25,31836.77,S010,Active
+P00313,FitPeak Smartphones Model 0313,Electronics,Smartphones,GlowLab,6276.2,8132.27,S030,Active
+P00314,Everyday Furniture Model 0314,Home & Kitchen,Furniture,Everyday,15423.34,18268.14,S052,Active
+P00315,ReadMore Sportswear Model 0315,Sports,Sportswear,Everyday,15789.22,27038.85,S016,Active
+P00316,FitPeak Fiction Model 0316,Books,Fiction,UrbanWeave,4147.63,6010.07,S050,Active
+P00317,Vivid Skincare Model 0317,beauty,Skincare,Everyday,8085.39,14121.24,S064,Active
+P00318,FitPeak Education Model 0318,Books,Education,CorePlus,2974.91,3945.95,S035,Active
+P00319,GlowLab Makeup Model 0319,Beauty,Makeup,Everyday,22323.12,28243.94,S040,Active
+P00320,Aster Audio Model 0320,Electronics,Audio,CorePlus,16059.76,20301.17,S049,Active
+P00321,GlowLab Watches Model 0321,Fashion,Watches,UrbanWeave,13937.44,22742.0,S051,Active
+P00322,HomeNest Accessories Model 0322,Sports,Accessories,Vivid,6536.05,10221.81,S056,Active
+P00323,NovaTech Fragrance Model 0323,Beauty,Fragrance,ReadMore,21365.43,35601.71,S075,Active
+P00324,UrbanWeave Audio Model 0324,Electronics,Audio,GlowLab,5420.14,9641.66,S080,Active
+P00325,HomeNest Fragrance Model 0325,Beauty,Fragrance,HomeNest,12354.05,16557.79,S017,Active
+P00326,NovaTech Fragrance Model 0326,Beauty,Fragrance,Aster,7433.22,11745.42,S020,Active
+P00327,CorePlus Smartphones Model 0327,Electronics,Smartphones,FitPeak,21246.03,33789.1,S060,Active
+P00328,Aster Smartphones Model 0328,Electronics,Smartphones,UrbanWeave,7606.14,9954.42,S054,Active
+P00329,ReadMore Accessories Model 0329,Electronics,Accessories,Aster,21903.5,25295.48,S028,Active
+P00330,UrbanWeave Kitchen Appliances Model 0330,Home & Kitchen,Kitchen Appliances,Everyday,698.27,793.13,S043,Active
+P00331,UrbanWeave Personal Care Model 0331,Beauty,Personal Care,Aster,1920.75,3214.34,S031,Active
+P00332,ReadMore Personal Care Model 0332,Beauty,Personal Care,HomeNest,9523.13,15588.26,S064,Active
+P00333,Vivid Non-fiction Model 0333,Books,Non-fiction,NovaTech,14136.37,20557.98,S038,Active
+P00334,Aster Cookware Model 0334,Home & Kitchen,Cookware,Everyday,15326.9,28327.96,S024,Active
+P00335,CorePlus Women Clothing Model 0335,Fashion,Women Clothing,HomeNest,18404.36,29342.88,S035,Active
+P00336,CorePlus Cameras Model 0336,Electronics,Cameras,NovaTech,9105.28,14770.07,S047,Discontinued
+P00337,ReadMore Outdoor Model 0337,Sports,Outdoor,HomeNest,24074.99,33688.36,S078,Discontinued
+P00338,CorePlus Bedding Model 0338,Home & Kitchen,Bedding,GlowLab,7999.38,13178.81,S037,Active
+P00339,FitPeak Furniture Model 0339,Home & Kitchen,Furniture,NovaTech,21987.89,33627.56,S079,Active
+P00340,CorePlus Home Decor Model 0340,Home & Kitchen,Home Decor,CorePlus,16509.29,18563.91,S073,Active
+P00341,Aster Makeup Model 0341,Beauty,Makeup,Aster,2333.91,4253.93,S007,Active
+P00342,Vivid Home Decor Model 0342,Home & Kitchen,Home Decor,CorePlus,1191.47,1653.59,S043,Active
+P00343,Aster Skincare Model 0343,beauty,Skincare,HomeNest,13841.97,18464.25,S036,Active
+P00344,Everyday Skincare Model 0344,Beauty,Skincare,FitPeak,12759.69,18118.44,S059,Active
+P00345,CorePlus Accessories Model 0345,electronics,Accessories,Vivid,5711.42,6613.45,S049,Active
+P00346,NovaTech Cameras Model 0346,electronics,Cameras,FitPeak,3205.13,4150.64,S055,Active
+P00347,Vivid Cycling Model 0347,sports,Cycling,HomeNest,6329.78,9360.16,S035,Active
+P00348,Aster Outdoor Model 0348,Sports,Outdoor,CorePlus,20110.45,28191.08,S045,Active
+P00349,Vivid Personal Care Model 0349,Beauty,Personal Care,Vivid,6435.18,10758.23,S002,Active
+P00350,HomeNest Smartphones Model 0350,Electronics,Smartphones,GlowLab,3241.38,5358.44,S013,Active
+P00351,ReadMore Sportswear Model 0351,Sports,Sportswear,Everyday,21993.99,29104.18,S033,Active
+P00352,Aster Stationery Model 0352,Books,Stationery,Everyday,1146.48,1720.43,S015,Active
+P00353,GlowLab Furniture Model 0353,Home & Kitchen,Furniture,NovaTech,9942.88,14487.73,S078,Active
+P00354,Vivid Haircare Model 0354,Beauty,Haircare,Aster,20595.71,26597.29,S070,Active
+P00355,Everyday Bedding Model 0355,Home & Kitchen,Bedding,HomeNest,19526.45,26767.78,S042,Active
+P00356,GlowLab Laptops Model 0356,Electronics,Laptops,Vivid,3520.41,5185.07,S027,Active
+P00357,GlowLab Audio Model 0357,Electronics,Audio,Everyday,4222.02,7093.89,S059,Active
+P00358,Aster Cameras Model 0358,Electronics,Cameras,UrbanWeave,12811.09,17861.91,S043,Discontinued
+P00359,UrbanWeave Personal Care Model 0359,Beauty,Personal Care,FitPeak,4092.64,7410.23,S031,Active
+P00360,Everyday Bedding Model 0360,Home & Kitchen,Bedding,Vivid,12430.11,15213.28,S053,Active
+P00361,NovaTech Children Model 0361,Books,Children,Aster,10894.37,20050.14,S048,Active
+P00362,CorePlus Makeup Model 0362,Beauty,Makeup,GlowLab,22537.2,29988.8,S080,Active
+P00363,CorePlus Haircare Model 0363,Beauty,Haircare,Everyday,2955.29,3663.2,S003,Active
+P00364,GlowLab Cycling Model 0364,Sports,Cycling,FitPeak,13896.18,16515.19,S002,Active
+P00365,ReadMore Laptops Model 0365,Electronics,Laptops,Vivid,15134.61,17846.8,S059,Active
+P00366,FitPeak Kitchen Appliances Model 0366,Home & Kitchen,Kitchen Appliances,HomeNest,2975.7,4312.07,S054,Active
+P00367,Aster Non-fiction Model 0367,Books,Non-fiction,HomeNest,881.55,998.17,S075,Active
+P00368,Everyday Bags Model 0368,Fashion,Bags,UrbanWeave,1447.7,2174.93,S033,Active
+P00369,NovaTech Skincare Model 0369,Beauty,Skincare,UrbanWeave,11684.49,16233.27,S047,Discontinued
+P00370,ReadMore Kitchen Appliances Model 0370,Home & Kitchen,Kitchen Appliances,UrbanWeave,4856.65,5914.18,S041,Active
+P00371,NovaTech Haircare Model 0371,Beauty,Haircare,ReadMore,20590.05,29662.42,S009,Active
+P00372,NovaTech Children Model 0372,books,Children,GlowLab,6545.48,10062.16,S047,Active
+P00373,Vivid Fitness Model 0373,Sports,Fitness,CorePlus,24896.27,43430.11,S074,Active
+P00374,GlowLab Accessories Model 0374,electronics,Accessories,Vivid,8211.47,13913.37,S073,Active
+P00375,ReadMore Audio Model 0375,Electronics,Audio,HomeNest,16326.65,28024.81,S037,Active
+P00376,Aster Skincare Model 0376,Beauty,Skincare,Aster,19884.05,25218.07,S074,Active
+P00377,Everyday Cycling Model 0377,Sports,Cycling,Aster,13852.01,17272.07,S050,Discontinued
+P00378,HomeNest Audio Model 0378,Electronics,Audio,Aster,17551.72,29224.31,S056,Active
+P00379,ReadMore Skincare Model 0379,Beauty,Skincare,Aster,645.0,1103.03,S060,Active
+P00380,NovaTech Laptops Model 0380,Electronics,Laptops,NovaTech,23829.49,41489.04,S060,Active
+P00381,ReadMore Education Model 0381,Books,Education,CorePlus,1451.38,2115.83,S056,Active
+P00382,UrbanWeave Education Model 0382,Books,Education,Everyday,18097.16,29176.04,S021,Active
+P00383,FitPeak Fitness Model 0383,Sports,Fitness,Vivid,21906.44,39621.3,S080,Active
+P00384,ReadMore Education Model 0384,Books,Education,Aster,8209.7,12711.78,S056,Active
+P00385,Everyday Sportswear Model 0385,sports,Sportswear,Everyday,24852.78,37199.27,S056,Active
+P00386,GlowLab Accessories Model 0386,Sports,Accessories,ReadMore,2915.39,5141.94,S007,Active
+P00387,Aster Fragrance Model 0387,Beauty,Fragrance,CorePlus,19186.95,27461.82,S030,Active
+P00388,UrbanWeave Accessories Model 0388,sports,Accessories,Aster,10654.42,14456.68,S071,Active
+P00389,CorePlus Skincare Model 0389,Beauty,Skincare,CorePlus,12512.8,22958.18,S027,Active
+P00390,Vivid Cameras Model 0390,Electronics,Cameras,Aster,16382.45,20210.46,S044,Active
+P00391,GlowLab Watches Model 0391,Fashion,Watches,HomeNest,4949.21,5813.41,S053,Active
+P00392,NovaTech Non-fiction Model 0392,Books,Non-fiction,UrbanWeave,22864.07,34292.27,S008,Active
+P00393,UrbanWeave Makeup Model 0393,Beauty,Makeup,GlowLab,17646.43,24231.57,S080,Active
+P00394,GlowLab Stationery Model 0394,Books,Stationery,CorePlus,18496.3,27589.77,S048,Active
+P00395,CorePlus Footwear Model 0395,Fashion,Footwear,GlowLab,4725.27,5815.18,S045,Active
+P00396,UrbanWeave Fiction Model 0396,Books,Fiction,NovaTech,20253.17,28727.44,S054,Active
+P00397,UrbanWeave Smartphones Model 0397,Electronics,Smartphones,Vivid,14327.15,24731.16,S075,Active
+P00398,Aster Watches Model 0398,Fashion,Watches,ReadMore,24321.14,32736.42,S072,Active
+P00399,GlowLab Education Model 0399,Books,Education,HomeNest,4837.08,5880.24,S080,Active
+P00400,Aster Women Clothing Model 0400,Fashion,Women Clothing,Aster,13781.19,23090.85,S015,Active
+P00401,ReadMore Non-fiction Model 0401,Books,Non-fiction,FitPeak,24260.96,30742.84,S071,Active
+P00402,FitPeak Laptops Model 0402,Electronics,Laptops,GlowLab,1665.14,2672.91,S006,Active
+P00403,Everyday Audio Model 0403,Electronics,Audio,GlowLab,20238.49,31538.11,S024,Active
+P00404,Aster Makeup Model 0404,Beauty,Makeup,FitPeak,21237.57,35411.19,S023,Active
+P00405,FitPeak Fitness Model 0405,Sports,Fitness,Vivid,488.55,578.15,S059,Active
+P00406,GlowLab Home Decor Model 0406,Home & Kitchen,Home Decor,GlowLab,11125.43,14524.52,S016,Active
+P00407,HomeNest Cameras Model 0407,Electronics,Cameras,GlowLab,10349.05,12310.49,S077,Discontinued
+P00408,FitPeak Smartphones Model 0408,Electronics,Smartphones,NovaTech,21821.17,32296.66,S070,Active
+P00409,Aster Footwear Model 0409,Fashion,Footwear,GlowLab,19002.69,31035.46,S039,Active
+P00410,ReadMore Sportswear Model 0410,Sports,Sportswear,Everyday,4443.22,6886.62,S023,Discontinued
+P00411,GlowLab Non-fiction Model 0411,Books,Non-fiction,UrbanWeave,14932.43,22862.62,S035,Active
+P00412,NovaTech Sportswear Model 0412,Sports,Sportswear,ReadMore,11254.72,12673.48,S065,Active
+P00413,NovaTech Education Model 0413,Books,Education,FitPeak,5374.5,9147.9,S010,Discontinued
+P00414,Aster Accessories Model 0414,Electronics,Accessories,FitPeak,7123.55,11832.26,S033,Active
+P00415,GlowLab Smartphones Model 0415,Electronics,Smartphones,HomeNest,14028.65,22819.09,S070,Discontinued
+P00416,NovaTech Home Decor Model 0416,Home & Kitchen,Home Decor,HomeNest,15223.59,24059.46,S019,Active
+P00417,FitPeak Outdoor Model 0417,Sports,Outdoor,Vivid,18791.67,28976.48,S033,Active
+P00418,ReadMore Watches Model 0418,Fashion,Watches,HomeNest,13345.67,22363.87,S028,Active
+P00419,HomeNest Furniture Model 0419,Home & Kitchen,Furniture,Aster,13828.38,25005.12,S027,Active
+P00420,GlowLab Sportswear Model 0420,Sports,Sportswear,UrbanWeave,17470.94,30076.96,S079,Active
+P00421,Aster Fitness Model 0421,Sports,Fitness,FitPeak,15846.3,25614.85,S015,Active
+P00422,CorePlus Haircare Model 0422,Beauty,Haircare,GlowLab,14287.36,16103.24,S022,Active
+P00423,NovaTech Accessories Model 0423,Electronics,Accessories,CorePlus,895.01,1384.98,S024,Active
+P00424,Everyday Stationery Model 0424,Books,Stationery,ReadMore,13498.04,24497.04,S054,Active
+P00425,Vivid Stationery Model 0425,Books,Stationery,Everyday,7245.78,11164.63,S019,Active
+P00426,Everyday Footwear Model 0426,Fashion,Footwear,UrbanWeave,2725.95,4136.28,S037,Active
+P00427,HomeNest Bedding Model 0427,Home & Kitchen,Bedding,Aster,22640.72,26165.31,S031,Active
+P00428,Aster Stationery Model 0428,Books,Stationery,Everyday,8706.42,10234.39,S010,Active
+P00429,HomeNest Outdoor Model 0429,Sports,Outdoor,ReadMore,23189.87,41641.94,S073,Discontinued
+P00430,CorePlus Women Clothing Model 0430,Fashion,Women Clothing,Aster,24398.14,32736.68,S068,Active
+P00431,CorePlus Non-fiction Model 0431,Books,Non-fiction,ReadMore,13432.06,17846.77,S016,Active
+P00432,HomeNest Accessories Model 0432,Electronics,Accessories,CorePlus,21016.15,28891.13,S042,Active
+P00433,CorePlus Stationery Model 0433,Books,Stationery,ReadMore,24585.6,35883.06,S059,Active
+P00434,FitPeak Watches Model 0434,Fashion,Watches,FitPeak,15007.47,18272.49,S075,Active
+P00435,UrbanWeave Haircare Model 0435,Beauty,Haircare,UrbanWeave,7697.86,9589.08,S033,Active
+P00436,Everyday Cookware Model 0436,Home & Kitchen,Cookware,HomeNest,3386.27,5453.41,S022,Active
+P00437,FitPeak Accessories Model 0437,Electronics,Accessories,NovaTech,17244.02,29168.62,S046,Discontinued
+P00438,ReadMore Cookware Model 0438,Home & Kitchen,Cookware,ReadMore,6189.67,7870.54,S054,Active
+P00439,HomeNest Outdoor Model 0439,Sports,Outdoor,CorePlus,17010.27,28432.39,S020,Active
+P00440,Everyday Personal Care Model 0440,Beauty,Personal Care,Everyday,8185.12,10659.86,S080,Active
+P00441,Everyday Sportswear Model 0441,Sports,Sportswear,HomeNest,10442.59,18097.83,S032,Active
+P00442,CorePlus Footwear Model 0442,Fashion,Footwear,Aster,13833.0,24597.16,S019,Active
+P00443,HomeNest Makeup Model 0443,Beauty,Makeup,UrbanWeave,1615.63,2887.19,S021,Active
+P00444,NovaTech Cycling Model 0444,sports,Cycling,FitPeak,11735.76,20523.85,S038,Active
+P00445,Aster Non-fiction Model 0445,Books,Non-fiction,Vivid,10839.92,16819.24,S030,Active
+P00446,Aster Cookware Model 0446,Home & Kitchen,Cookware,FitPeak,24187.8,44668.67,S017,Active
+P00447,ReadMore Non-fiction Model 0447,books,Non-fiction,Everyday,19502.51,25950.1,S056,Active
+P00448,FitPeak Sportswear Model 0448,Sports,Sportswear,FitPeak,9445.85,11269.86,S010,Active
+P00449,Everyday Personal Care Model 0449,Beauty,Personal Care,Everyday,20444.14,34895.94,S003,Active
+P00450,GlowLab Fragrance Model 0450,Beauty,Fragrance,ReadMore,3702.31,6438.65,S072,Active
+P00451,FitPeak Sportswear Model 0451,Sports,Sportswear,Vivid,15963.93,26125.73,S051,Active
+P00452,ReadMore Home Decor Model 0452,home & kitchen,Home Decor,UrbanWeave,3578.03,4953.3,S026,Active
+P00453,Vivid Men Clothing Model 0453,Fashion,Men Clothing,CorePlus,20651.55,36025.79,S070,Active
+P00454,FitPeak Haircare Model 0454,Beauty,Haircare,Everyday,12640.56,19204.15,S013,Discontinued
+P00455,ReadMore Cycling Model 0455,Sports,Cycling,Vivid,11378.07,20753.9,S066,Active
+P00456,GlowLab Bedding Model 0456,Home & Kitchen,Bedding,FitPeak,13054.2,17984.91,S013,Active
+P00457,FitPeak Home Decor Model 0457,Home & Kitchen,Home Decor,UrbanWeave,10319.11,13836.47,S033,Active
+P00458,Aster Laptops Model 0458,Electronics,Laptops,Aster,3292.7,5417.82,S078,Active
+P00459,Aster Home Decor Model 0459,Home & Kitchen,Home Decor,HomeNest,22318.2,38893.77,S021,Active
+P00460,FitPeak Outdoor Model 0460,Sports,Outdoor,GlowLab,21892.61,29920.49,S062,Active
+P00461,Aster Education Model 0461,Books,Education,ReadMore,17474.25,29553.94,S058,Active
+P00462,NovaTech Fiction Model 0462,Books,Fiction,CorePlus,14149.46,19894.72,S067,Active
+P00463,Vivid Home Decor Model 0463,Home & Kitchen,Home Decor,HomeNest,5741.52,9721.82,S044,Active
+P00464,CorePlus Haircare Model 0464,Beauty,Haircare,Everyday,21356.64,28851.13,S055,Active
+P00465,NovaTech Education Model 0465,Books,Education,UrbanWeave,15197.02,17243.16,S076,Active
+P00466,GlowLab Home Decor Model 0466,Home & Kitchen,Home Decor,UrbanWeave,13348.08,23019.27,S013,Active
+P00467,HomeNest Kitchen Appliances Model 0467,Home & Kitchen,Kitchen Appliances,Everyday,21010.25,38093.24,S063,Active
+P00468,Aster Laptops Model 0468,Electronics,Laptops,Everyday,11035.63,13423.31,S070,Active
+P00469,FitPeak Accessories Model 0469,Sports,Accessories,Vivid,12395.45,21564.5,S017,Active
+P00470,CorePlus Bags Model 0470,Fashion,Bags,Everyday,9930.19,13550.96,S038,Active
+P00471,ReadMore Outdoor Model 0471,Sports,Outdoor,FitPeak,6070.96,8260.68,S062,Active
+P00472,GlowLab Accessories Model 0472,Electronics,Accessories,FitPeak,7024.08,9695.97,S043,Active
+P00473,FitPeak Sportswear Model 0473,Sports,Sportswear,ReadMore,19177.89,23801.8,S007,Active
+P00474,CorePlus Home Decor Model 0474,home & kitchen,Home Decor,CorePlus,23922.62,31673.53,S013,Active
+P00475,GlowLab Outdoor Model 0475,Sports,Outdoor,Vivid,14151.55,19784.53,S080,Active
+P00476,UrbanWeave Fiction Model 0476,books,Fiction,GlowLab,4848.72,6615.24,S051,Active
+P00477,GlowLab Bedding Model 0477,Home & Kitchen,Bedding,UrbanWeave,9882.97,17871.15,S054,Active
+P00478,CorePlus Children Model 0478,Books,Children,Everyday,15975.26,27643.34,S052,Active
+P00479,FitPeak Accessories Model 0479,Sports,Accessories,UrbanWeave,7928.82,12808.78,S068,Active
+P00480,FitPeak Men Clothing Model 0480,Fashion,Men Clothing,CorePlus,4729.55,5839.85,S072,Active
+P00481,CorePlus Non-fiction Model 0481,Books,Non-fiction,NovaTech,1278.16,2266.91,S070,Active
+P00482,Aster Cookware Model 0482,Home & Kitchen,Cookware,HomeNest,11374.63,17683.91,S061,Active
+P00483,Everyday Watches Model 0483,Fashion,Watches,Aster,2031.56,2716.24,S027,Active
+P00484,Aster Makeup Model 0484,Beauty,Makeup,ReadMore,21871.72,25221.14,S063,Active
+P00485,GlowLab Cameras Model 0485,Electronics,Cameras,FitPeak,3947.47,6629.02,S047,Active
+P00486,UrbanWeave Fitness Model 0486,Sports,Fitness,FitPeak,12434.81,19378.47,S048,Active
+P00487,GlowLab Haircare Model 0487,Beauty,Haircare,ReadMore,4420.04,6224.54,S033,Active
+P00488,Aster Footwear Model 0488,Fashion,Footwear,HomeNest,20256.62,36482.19,S040,Active
+P00489,Everyday Children Model 0489,Books,Children,NovaTech,1107.97,1429.53,S011,Active
+P00490,ReadMore Fiction Model 0490,books,Fiction,NovaTech,9457.29,17482.03,S036,Active
+P00491,HomeNest Watches Model 0491,Fashion,Watches,NovaTech,10224.25,12369.68,S012,Active
+P00492,CorePlus Accessories Model 0492,Electronics,Accessories,FitPeak,14546.56,19556.26,S044,Active
+P00493,GlowLab Men Clothing Model 0493,Fashion,Men Clothing,FitPeak,12936.55,23611.62,S054,Active
+P00494,GlowLab Fiction Model 0494,Books,Fiction,ReadMore,6168.2,10132.3,S001,Active
+P00495,GlowLab Stationery Model 0495,books,Stationery,ReadMore,24183.04,39141.32,S053,Active
+P00496,Aster Cameras Model 0496,Electronics,Cameras,HomeNest,18398.99,32082.34,S072,Active
+P00497,FitPeak Haircare Model 0497,Beauty,Haircare,GlowLab,10863.98,15854.56,S041,Active
+P00498,NovaTech Non-fiction Model 0498,Books,Non-fiction,Everyday,17498.08,31549.05,S044,Active
+P00499,ReadMore Men Clothing Model 0499,Fashion,Men Clothing,Everyday,7054.04,11448.59,S015,Active
+P00500,NovaTech Children Model 0500,Books,Children,Everyday,1468.23,1719.43,S039,Active
+P00501,Vivid Accessories Model 0501,electronics,Accessories,GlowLab,22130.49,36042.24,S056,Active
+P00502,GlowLab Fragrance Model 0502,Beauty,Fragrance,NovaTech,6821.18,11571.36,S058,Active
+P00503,UrbanWeave Furniture Model 0503,Home & Kitchen,Furniture,Everyday,24988.16,30904.86,S053,Active
+P00504,GlowLab Audio Model 0504,Electronics,Audio,HomeNest,1399.21,1889.57,S030,Active
+P00505,GlowLab Audio Model 0505,Electronics,Audio,Everyday,1549.37,2632.46,S044,Active
+P00506,Vivid Fitness Model 0506,Sports,Fitness,FitPeak,14717.98,22246.84,S059,Active
+P00507,HomeNest Cameras Model 0507,Electronics,Cameras,Vivid,794.48,1420.56,S041,Active
+P00508,Everyday Cameras Model 0508,Electronics,Cameras,Vivid,12848.98,22638.08,S042,Active
+P00509,Vivid Home Decor Model 0509,Home & Kitchen,Home Decor,HomeNest,9885.07,16294.82,S047,Active
+P00510,Vivid Fiction Model 0510,Books,Fiction,UrbanWeave,6182.56,9060.24,S080,Active
+P00511,HomeNest Smartphones Model 0511,Electronics,Smartphones,ReadMore,17991.45,32510.63,S006,Active
+P00512,CorePlus Accessories Model 0512,Electronics,Accessories,HomeNest,1269.06,1751.51,S075,Active
+P00513,ReadMore Cycling Model 0513,Sports,Cycling,NovaTech,4303.37,6565.84,S062,Active
+P00514,FitPeak Accessories Model 0514,Sports,Accessories,CorePlus,2755.86,4679.75,S044,Active
+P00515,NovaTech Home Decor Model 0515,Home & Kitchen,Home Decor,ReadMore,14884.36,21156.47,S048,Active
+P00516,CorePlus Women Clothing Model 0516,Fashion,Women Clothing,HomeNest,2845.91,3846.55,S050,Active
+P00517,ReadMore Makeup Model 0517,Beauty,Makeup,CorePlus,3198.51,3694.4,S056,Active
+P00518,NovaTech Sportswear Model 0518,Sports,Sportswear,CorePlus,4071.62,6433.29,S066,Active
+P00519,Everyday Women Clothing Model 0519,Fashion,Women Clothing,NovaTech,11117.69,15816.73,S049,Active
+P00520,CorePlus Home Decor Model 0520,home & kitchen,Home Decor,CorePlus,9126.0,14642.84,S066,Active
+P00521,Vivid Audio Model 0521,Electronics,Audio,FitPeak,21335.2,26728.76,S056,Active
+P00522,Everyday Stationery Model 0522,Books,Stationery,Everyday,11901.73,20622.95,S054,Active
+P00523,NovaTech Education Model 0523,Books,Education,Everyday,164.17,301.03,S062,Active
+P00524,FitPeak Footwear Model 0524,Fashion,Footwear,HomeNest,23728.64,41601.77,S038,Active
+P00525,HomeNest Laptops Model 0525,Electronics,Laptops,HomeNest,19519.54,24455.54,S052,Active
+P00526,HomeNest Accessories Model 0526,Sports,Accessories,GlowLab,2865.11,3330.18,S048,Active
+P00527,Aster Accessories Model 0527,Sports,Accessories,FitPeak,16752.19,21355.01,S078,Active
+P00528,Everyday Cycling Model 0528,Sports,Cycling,HomeNest,12226.89,21281.85,S078,Active
+P00529,Aster Children Model 0529,Books,Children,FitPeak,6327.11,7348.7,S040,Discontinued
+P00530,Everyday Watches Model 0530,Fashion,Watches,ReadMore,2375.89,3762.25,S028,Active
+P00531,Aster Fragrance Model 0531,Beauty,Fragrance,Aster,1860.13,2677.59,S055,Active
+P00532,HomeNest Kitchen Appliances Model 0532,Home & Kitchen,Kitchen Appliances,NovaTech,20443.77,36622.32,S034,Discontinued
+P00533,Everyday Outdoor Model 0533,Sports,Outdoor,FitPeak,10926.38,19124.55,S066,Active
+P00534,Everyday Cameras Model 0534,Electronics,Cameras,NovaTech,22960.12,39281.37,S051,Discontinued
+P00535,ReadMore Men Clothing Model 0535,Fashion,Men Clothing,UrbanWeave,20897.17,37028.44,S072,Active
+P00536,NovaTech Fitness Model 0536,sports,Fitness,FitPeak,2963.96,5285.69,S061,Active
+P00537,FitPeak Personal Care Model 0537,beauty,Personal Care,FitPeak,17276.18,25406.6,S071,Active
+P00538,CorePlus Home Decor Model 0538,Home & Kitchen,Home Decor,Vivid,21981.53,26530.41,S032,Active
+P00539,HomeNest Audio Model 0539,Electronics,Audio,NovaTech,654.28,872.87,S022,Active
+P00540,HomeNest Kitchen Appliances Model 0540,Home & Kitchen,Kitchen Appliances,Everyday,11683.06,15559.6,S075,Active
+P00541,Aster Footwear Model 0541,Fashion,Footwear,UrbanWeave,22724.01,41377.18,S064,Active
+P00542,FitPeak Fiction Model 0542,Books,Fiction,NovaTech,17024.79,26479.0,S049,Active
+P00543,GlowLab Women Clothing Model 0543,Fashion,Women Clothing,Everyday,17623.42,21406.19,S047,Active
+P00544,UrbanWeave Haircare Model 0544,Beauty,Haircare,NovaTech,5277.99,8677.63,S072,Active
+P00545,Aster Laptops Model 0545,Electronics,Laptops,HomeNest,2215.61,3480.75,S051,Active
+P00546,ReadMore Bedding Model 0546,Home & Kitchen,Bedding,Aster,22382.54,32204.47,S062,Active
+P00547,UrbanWeave Children Model 0547,Books,Children,NovaTech,17647.82,25257.35,S066,Active
+P00548,UrbanWeave Furniture Model 0548,Home & Kitchen,Furniture,Everyday,14469.57,18603.94,S011,Active
+P00549,UrbanWeave Audio Model 0549,Electronics,Audio,ReadMore,7180.48,12153.62,S048,Discontinued
+P00550,Everyday Fragrance Model 0550,Beauty,Fragrance,GlowLab,12008.69,18998.8,S042,Active
+P00551,Vivid Audio Model 0551,Electronics,Audio,Aster,21332.29,32530.87,S046,Active
+P00552,NovaTech Sportswear Model 0552,Sports,Sportswear,FitPeak,18889.04,27714.04,S052,Active
+P00553,ReadMore Accessories Model 0553,Sports,Accessories,UrbanWeave,18379.83,25892.43,S064,Active
+P00554,CorePlus Stationery Model 0554,Books,Stationery,ReadMore,12681.16,16102.88,S041,Active
+P00555,HomeNest Cookware Model 0555,Home & Kitchen,Cookware,Aster,5741.82,8230.51,S017,Active
+P00556,Everyday Haircare Model 0556,Beauty,Haircare,Vivid,24958.85,30303.83,S057,Active
+P00557,Everyday Watches Model 0557,Fashion,Watches,Everyday,9194.48,11978.2,S062,Active
+P00558,UrbanWeave Haircare Model 0558,Beauty,Haircare,UrbanWeave,5588.67,9079.31,S043,Active
+P00559,CorePlus Outdoor Model 0559,Sports,Outdoor,Everyday,21410.94,34645.88,S057,Active
+P00560,CorePlus Personal Care Model 0560,Beauty,Personal Care,UrbanWeave,16627.85,19675.57,S004,Active
+P00561,FitPeak Fitness Model 0561,Sports,Fitness,Aster,3507.91,4329.48,S052,Discontinued
+P00562,ReadMore Sportswear Model 0562,Sports,Sportswear,FitPeak,24905.09,40150.44,S065,Active
+P00563,Aster Furniture Model 0563,Home & Kitchen,Furniture,CorePlus,8274.97,12759.92,S054,Active
+P00564,HomeNest Makeup Model 0564,Beauty,Makeup,Vivid,11100.18,19247.13,S011,Active
+P00565,HomeNest Kitchen Appliances Model 0565,Home & Kitchen,,HomeNest,5540.5,7319.97,S018,Active
+P00566,Aster Accessories Model 0566,electronics,Accessories,Vivid,6183.88,8603.74,S018,Active
+P00567,HomeNest Men Clothing Model 0567,Fashion,Men Clothing,UrbanWeave,7853.62,10526.9,S079,Active
+P00568,UrbanWeave Bedding Model 0568,Home & Kitchen,Bedding,UrbanWeave,14794.83,18679.57,S073,Active
+P00569,Aster Bags Model 0569,Fashion,Bags,ReadMore,10074.96,16005.9,S019,Active
+P00570,UrbanWeave Laptops Model 0570,Electronics,Laptops,ReadMore,15658.97,18934.67,S054,Active
+P00571,HomeNest Fragrance Model 0571,Beauty,Fragrance,ReadMore,13953.38,19509.22,S067,Active
+P00572,Aster Furniture Model 0572,Home & Kitchen,Furniture,ReadMore,19665.43,27124.29,S006,Active
+P00573,GlowLab Watches Model 0573,Fashion,Watches,CorePlus,20755.47,32068.83,S024,Active
+P00574,Everyday Accessories Model 0574,Electronics,Accessories,UrbanWeave,7283.66,9548.38,S005,Active
+P00575,HomeNest Cookware Model 0575,Home & Kitchen,Cookware,CorePlus,19006.74,34046.41,S047,Active
+P00576,GlowLab Accessories Model 0576,Sports,Accessories,CorePlus,6679.79,8942.76,S037,Discontinued
+P00577,Vivid Kitchen Appliances Model 0577,home & kitchen,Kitchen Appliances,FitPeak,2190.4,3819.89,S027,Active
+P00578,Aster Cycling Model 0578,Sports,Cycling,Aster,11918.25,17773.62,S033,Active
+P00579,GlowLab Kitchen Appliances Model 0579,Home & Kitchen,Kitchen Appliances,Everyday,18069.64,29772.81,S010,Active
+P00580,Vivid Laptops Model 0580,Electronics,Laptops,ReadMore,14735.58,19865.06,S036,Active
+P00581,HomeNest Smartphones Model 0581,electronics,Smartphones,Vivid,12606.1,18107.67,S064,Active
+P00582,Vivid Cycling Model 0582,Sports,Cycling,Vivid,20732.23,27510.41,S042,Active
+P00583,Aster Children Model 0583,Books,Children,ReadMore,16974.44,21023.27,S051,Active
+P00584,UrbanWeave Outdoor Model 0584,Sports,Outdoor,GlowLab,247.31,417.58,S049,Active
+P00585,HomeNest Non-fiction Model 0585,Books,Non-fiction,ReadMore,600.46,941.61,S039,Active
+P00586,GlowLab Fitness Model 0586,Sports,Fitness,Vivid,136.58,245.53,S060,Active
+P00587,GlowLab Footwear Model 0587,Fashion,Footwear,UrbanWeave,22500.55,34174.1,S048,Active
+P00588,NovaTech Non-fiction Model 0588,Books,Non-fiction,Vivid,6516.56,7337.53,S077,Active
+P00589,NovaTech Footwear Model 0589,Fashion,Footwear,FitPeak,5267.94,8899.94,S011,Active
+P00590,UrbanWeave Education Model 0590,Books,Education,UrbanWeave,22407.25,30767.79,S052,Active
+P00591,UrbanWeave Smartphones Model 0591,Electronics,Smartphones,FitPeak,5030.23,8478.96,S076,Active
+P00592,CorePlus Cookware Model 0592,Home & Kitchen,Cookware,CorePlus,16043.32,27610.97,S043,Discontinued
+P00593,NovaTech Cycling Model 0593,Sports,Cycling,ReadMore,3265.45,4280.43,S052,Active
+P00594,HomeNest Skincare Model 0594,Beauty,Skincare,NovaTech,8468.33,13282.06,S026,Active
+P00595,CorePlus Accessories Model 0595,Electronics,Accessories,Everyday,16336.09,29668.44,S061,Active
+P00596,HomeNest Non-fiction Model 0596,Books,Non-fiction,NovaTech,631.09,855.76,S030,Active
+P00597,HomeNest Makeup Model 0597,Beauty,Makeup,Aster,7768.85,9902.82,S003,Active
+P00598,ReadMore Makeup Model 0598,Beauty,Makeup,CorePlus,2364.4,3797.6,S015,Active
+P00599,UrbanWeave Fitness Model 0599,Sports,Fitness,HomeNest,10851.38,17636.62,S064,Active
+P00600,FitPeak Footwear Model 0600,Fashion,Footwear,ReadMore,4579.96,7464.14,S023,Active
+P00601,UrbanWeave Accessories Model 0601,Electronics,Accessories,Aster,23686.96,39590.81,S015,Active
+P00602,GlowLab Laptops Model 0602,Electronics,Laptops,FitPeak,13330.67,19429.92,S019,Active
+P00603,CorePlus Sportswear Model 0603,Sports,Sportswear,CorePlus,487.85,886.52,S009,Discontinued
+P00604,CorePlus Fiction Model 0604,Books,Fiction,Everyday,370.14,491.34,S020,Active
+P00605,ReadMore Fragrance Model 0605,Beauty,Fragrance,ReadMore,7153.89,10302.56,S009,Active
+P00606,HomeNest Haircare Model 0606,Beauty,Haircare,ReadMore,11270.3,17166.48,S017,Active
+P00607,Everyday Furniture Model 0607,Home & Kitchen,Furniture,Aster,23093.48,26333.06,S026,Active
+P00608,Everyday Accessories Model 0608,Sports,Accessories,HomeNest,10073.26,14682.83,S020,Active
+P00609,NovaTech Home Decor Model 0609,Home & Kitchen,Home Decor,Aster,21464.51,35635.75,S023,Discontinued
+P00610,HomeNest Haircare Model 0610,Beauty,Haircare,Everyday,19673.68,31429.54,S068,Active
+P00611,NovaTech Fiction Model 0611,Books,Fiction,HomeNest,9853.94,13876.05,S074,Active
+P00612,Everyday Accessories Model 0612,Sports,Accessories,GlowLab,11820.93,14281.75,S046,Active
+P00613,CorePlus Fitness Model 0613,Sports,Fitness,ReadMore,19754.68,23903.91,S025,Active
+P00614,Everyday Sportswear Model 0614,Sports,Sportswear,CorePlus,18276.0,23609.82,S032,Active
+P00615,Vivid Furniture Model 0615,Home & Kitchen,Furniture,Everyday,131.31,149.7,S079,Active
+P00616,GlowLab Cycling Model 0616,Sports,Cycling,Everyday,16244.83,22674.27,S042,Active
+P00617,Everyday Fragrance Model 0617,Beauty,Fragrance,Aster,14720.41,24449.46,S028,Active
+P00618,Aster Cookware Model 0618,Home & Kitchen,Cookware,NovaTech,7134.58,8454.7,S012,Active
+P00619,UrbanWeave Cookware Model 0619,Home & Kitchen,Cookware,HomeNest,17222.57,22965.39,S062,Active
+P00620,CorePlus Furniture Model 0620,Home & Kitchen,Furniture,FitPeak,19395.27,23245.83,S052,Active
+P00621,UrbanWeave Fitness Model 0621,Sports,Fitness,HomeNest,5043.54,8433.06,S055,Active
+P00622,UrbanWeave Non-fiction Model 0622,books,Non-fiction,FitPeak,7516.33,10858.38,S064,Active
+P00623,HomeNest Haircare Model 0623,Beauty,Haircare,Everyday,19276.97,33525.32,S061,Active
+P00624,CorePlus Cycling Model 0624,Sports,Cycling,,11263.16,18391.95,S059,Active
+P00625,FitPeak Fiction Model 0625,Books,Fiction,UrbanWeave,20449.16,36815.73,S046,Active
+P00626,UrbanWeave Accessories Model 0626,Electronics,Accessories,ReadMore,12555.32,15230.07,S015,Active
+P00627,Vivid Footwear Model 0627,Fashion,Footwear,CorePlus,7849.79,12736.71,S006,Active
+P00628,FitPeak Sportswear Model 0628,Sports,Sportswear,NovaTech,16390.7,18366.29,S069,Active
+P00629,NovaTech Fiction Model 0629,Books,Fiction,Everyday,16349.33,27870.42,S039,Active
+P00630,Aster Skincare Model 0630,beauty,Skincare,Vivid,19973.51,36098.77,S065,Active
+P00631,Everyday Smartphones Model 0631,Electronics,Smartphones,CorePlus,23831.78,36024.48,S038,Active
+P00632,HomeNest Footwear Model 0632,Fashion,Footwear,GlowLab,17031.46,25184.84,S010,Active
+P00633,UrbanWeave Fiction Model 0633,Books,Fiction,FitPeak,4353.23,6674.29,S023,Active
+P00634,Vivid Fiction Model 0634,Books,Fiction,CorePlus,19459.23,29065.39,S037,Active
+P00635,Everyday Men Clothing Model 0635,fashion,Men Clothing,Everyday,23589.16,29882.63,S004,Active
+P00636,Vivid Non-fiction Model 0636,Books,Non-fiction,Aster,4749.53,7655.09,S052,Active
+P00637,Aster Sportswear Model 0637,Sports,Sportswear,ReadMore,2465.34,3394.48,S021,Active
+P00638,ReadMore Kitchen Appliances Model 0638,Home & Kitchen,Kitchen Appliances,ReadMore,304.65,354.22,S060,Active
+P00639,FitPeak Audio Model 0639,Electronics,Audio,Everyday,5730.41,7704.69,S008,Active
+P00640,GlowLab Fragrance Model 0640,Beauty,Fragrance,Vivid,3522.97,5113.74,S047,Active
+P00641,CorePlus Bedding Model 0641,Home & Kitchen,Bedding,Everyday,7489.11,8646.81,S016,Active
+P00642,NovaTech Smartphones Model 0642,electronics,Smartphones,Vivid,9996.73,15309.77,S030,Active
+P00643,UrbanWeave Personal Care Model 0643,Beauty,Personal Care,Everyday,2464.6,3574.74,S029,Active
+P00644,Vivid Men Clothing Model 0644,fashion,Men Clothing,NovaTech,16287.86,27052.23,S039,Active
+P00645,FitPeak Cameras Model 0645,Electronics,Cameras,Aster,16577.43,25042.13,S032,Active
+P00646,Everyday Bags Model 0646,fashion,Bags,Vivid,17125.22,31175.26,S027,Active
+P00647,HomeNest Non-fiction Model 0647,Books,Non-fiction,FitPeak,3819.46,5221.2,S079,Active
+P00648,Everyday Smartphones Model 0648,Electronics,Smartphones,GlowLab,5745.12,6486.75,S041,Active
+P00649,NovaTech Cameras Model 0649,Electronics,Cameras,CorePlus,6279.61,7567.84,S062,Active
+P00650,CorePlus Sportswear Model 0650,Sports,Sportswear,GlowLab,20926.52,37607.06,S054,Discontinued
+P00651,Aster Fiction Model 0651,Books,Fiction,FitPeak,10762.11,13498.19,S077,Active
+P00652,HomeNest Bags Model 0652,Fashion,Bags,Everyday,10980.08,16870.55,S031,Active
+P00653,NovaTech Skincare Model 0653,Beauty,Skincare,HomeNest,18337.18,33198.56,S010,Active
+P00654,UrbanWeave Furniture Model 0654,Home & Kitchen,Furniture,GlowLab,9019.03,16030.69,S034,Active
+P00655,Everyday Personal Care Model 0655,Beauty,Personal Care,CorePlus,10645.17,16879.08,S045,Discontinued
+P00656,Aster Footwear Model 0656,Fashion,Footwear,HomeNest,4828.62,8242.99,S016,Active
+P00657,HomeNest Fragrance Model 0657,Beauty,Fragrance,UrbanWeave,2576.29,4089.68,S012,Active
+P00658,NovaTech Kitchen Appliances Model 0658,Home & Kitchen,Kitchen Appliances,Aster,4808.67,5805.51,S054,Active
+P00659,NovaTech Outdoor Model 0659,sports,Outdoor,Vivid,18059.14,32438.89,S026,Active
+P00660,ReadMore Stationery Model 0660,Books,Stationery,CorePlus,16017.1,25782.48,S066,Active
+P00661,NovaTech Bedding Model 0661,Home & Kitchen,Bedding,Everyday,9225.79,12935.82,S076,Active
+P00662,Everyday Furniture Model 0662,Home & Kitchen,Furniture,FitPeak,4395.89,7210.02,S021,Active
+P00663,HomeNest Sportswear Model 0663,Sports,Sportswear,CorePlus,20265.89,23195.95,S060,Discontinued
+P00664,Vivid Watches Model 0664,Fashion,Watches,Vivid,2145.04,2970.65,S035,Active
+P00665,Vivid Smartphones Model 0665,electronics,Smartphones,Everyday,12614.11,16537.59,S079,Active
+P00666,NovaTech Cycling Model 0666,sports,Cycling,UrbanWeave,7066.35,10706.96,S075,Active
+P00667,CorePlus Fiction Model 0667,Books,Fiction,ReadMore,12976.65,23296.01,S048,Active
+P00668,Everyday Personal Care Model 0668,Beauty,Personal Care,Everyday,18484.39,25923.68,S021,Active
+P00669,HomeNest Furniture Model 0669,Home & Kitchen,Furniture,Everyday,7237.82,8916.39,S003,Active
+P00670,Everyday Children Model 0670,Books,Children,GlowLab,22495.39,31852.18,S012,Active
+P00671,NovaTech Accessories Model 0671,Sports,Accessories,Aster,18570.21,33378.98,S027,Active
+P00672,Vivid Furniture Model 0672,Home & Kitchen,Furniture,NovaTech,3997.98,5442.86,S024,Active
+P00673,FitPeak Bedding Model 0673,Home & Kitchen,Bedding,HomeNest,2111.56,2463.59,S001,Active
+P00674,Everyday Smartphones Model 0674,Electronics,Smartphones,FitPeak,20834.02,31725.01,S063,Active
+P00675,FitPeak Bedding Model 0675,Home & Kitchen,Bedding,Aster,15531.44,24013.76,S080,Active
+P00676,Aster Watches Model 0676,Fashion,Watches,GlowLab,6305.16,7670.12,S013,Active
+P00677,Vivid Fiction Model 0677,Books,Fiction,UrbanWeave,18327.75,28303.08,S065,Active
+P00678,Vivid Makeup Model 0678,Beauty,Makeup,HomeNest,9938.1,17071.1,S042,Active
+P00679,Aster Accessories Model 0679,Electronics,Accessories,CorePlus,14226.38,23328.46,S010,Active
+P00680,Vivid Education Model 0680,Books,Education,FitPeak,2772.37,4839.41,S039,Active
+P00681,GlowLab Non-fiction Model 0681,Books,Non-fiction,UrbanWeave,22344.33,30558.16,S027,Active
+P00682,CorePlus Education Model 0682,Books,Education,HomeNest,19446.8,31876.43,S059,Active
+P00683,NovaTech Education Model 0683,Books,Education,Everyday,16764.46,19630.34,S077,Active
+P00684,Aster Watches Model 0684,Fashion,Watches,Vivid,24683.21,29762.78,S072,Active
+P00685,Everyday Women Clothing Model 0685,Fashion,Women Clothing,Aster,24742.8,28178.55,S077,Active
+P00686,UrbanWeave Fiction Model 0686,Books,Fiction,Everyday,15455.84,20276.52,S013,Active
+P00687,UrbanWeave Smartphones Model 0687,Electronics,Smartphones,HomeNest,20340.36,28010.36,S075,Active
+P00688,FitPeak Fiction Model 0688,Books,Fiction,UrbanWeave,16277.46,29932.15,S003,Active
+P00689,FitPeak Cookware Model 0689,home & kitchen,Cookware,Vivid,21713.23,39707.8,S075,Discontinued
+P00690,UrbanWeave Bedding Model 0690,Home & Kitchen,Bedding,ReadMore,11950.62,19912.16,S020,Active
+P00691,FitPeak Smartphones Model 0691,Electronics,Smartphones,NovaTech,11030.28,15732.53,S002,Active
+P00692,Vivid Men Clothing Model 0692,Fashion,Men Clothing,UrbanWeave,1557.25,2214.48,S079,Active
+P00693,CorePlus Outdoor Model 0693,Sports,Outdoor,HomeNest,16093.46,25159.28,S028,Active
+P00694,FitPeak Women Clothing Model 0694,Fashion,Women Clothing,FitPeak,12954.73,16309.38,S054,Active
+P00695,NovaTech Haircare Model 0695,Beauty,Haircare,ReadMore,3557.29,4266.86,S066,Discontinued
+P00696,UrbanWeave Cookware Model 0696,Home & Kitchen,Cookware,ReadMore,18036.2,20301.48,S039,Active
+P00697,UrbanWeave Footwear Model 0697,Fashion,Footwear,FitPeak,24713.22,31839.54,S071,Active
+P00698,ReadMore Children Model 0698,Books,Children,UrbanWeave,2658.07,3883.62,S005,Active
+P00699,UrbanWeave Education Model 0699,Books,Education,Aster,4796.25,6362.29,S039,Active
+P00700,Aster Kitchen Appliances Model 0700,home & kitchen,Kitchen Appliances,Everyday,5535.66,9892.2,S064,Active
+P00701,CorePlus Home Decor Model 0701,Home & Kitchen,Home Decor,Vivid,14925.96,27141.24,S014,Active
+P00702,GlowLab Audio Model 0702,Electronics,Audio,Vivid,12606.13,16693.15,S032,Active
+P00703,Aster Personal Care Model 0703,Beauty,Personal Care,UrbanWeave,13346.35,21178.95,S038,Active
+P00704,Vivid Accessories Model 0704,Electronics,Accessories,CorePlus,9341.88,12399.91,S031,Active
+P00705,Vivid Cameras Model 0705,Electronics,Cameras,CorePlus,21693.03,31241.23,S020,Active
+P00706,UrbanWeave Bags Model 0706,Fashion,Bags,CorePlus,20758.17,24303.23,S069,Active
+P00707,CorePlus Children Model 0707,Books,Children,GlowLab,4315.12,5292.53,S079,Active
+P00708,ReadMore Laptops Model 0708,electronics,Laptops,Everyday,4562.55,8240.39,S040,Active
+P00709,ReadMore Cycling Model 0709,sports,Cycling,CorePlus,10266.49,16744.14,S002,Active
+P00710,Aster Footwear Model 0710,Fashion,Footwear,NovaTech,9486.43,12323.2,S079,Active
+P00711,Everyday Stationery Model 0711,Books,Stationery,Aster,15390.7,21884.0,S021,Active
+P00712,GlowLab Watches Model 0712,fashion,Watches,GlowLab,13301.95,17652.19,S017,Active
+P00713,Everyday Cookware Model 0713,Home & Kitchen,Cookware,UrbanWeave,14821.86,18325.38,S061,Active
+P00714,UrbanWeave Non-fiction Model 0714,Books,Non-fiction,Everyday,7940.5,11854.06,S029,Active
+P00715,FitPeak Children Model 0715,Books,Children,Everyday,18845.15,30376.81,S011,Active
+P00716,Everyday Watches Model 0716,Fashion,Watches,GlowLab,6297.96,7830.06,S032,Active
+P00717,FitPeak Kitchen Appliances Model 0717,Home & Kitchen,Kitchen Appliances,Everyday,11014.69,18095.66,S004,Active
+P00718,CorePlus Sportswear Model 0718,Sports,Sportswear,UrbanWeave,6807.37,7885.0,S006,Active
+P00719,ReadMore Audio Model 0719,Electronics,Audio,HomeNest,15470.05,19479.95,S043,Active
+P00720,NovaTech Stationery Model 0720,Books,Stationery,Aster,8868.04,10432.26,S025,Active
+P00721,Everyday Fragrance Model 0721,Beauty,Fragrance,Everyday,4247.58,6003.05,S073,Active
+P00722,Everyday Accessories Model 0722,Electronics,Accessories,HomeNest,16594.79,24675.89,S078,Active
+P00723,FitPeak Makeup Model 0723,Beauty,Makeup,ReadMore,22834.04,27683.03,S038,Active
+P00724,Vivid Footwear Model 0724,Fashion,Footwear,NovaTech,12079.64,22160.48,S008,Active
+P00725,CorePlus Fragrance Model 0725,Beauty,Fragrance,CorePlus,17108.67,29843.42,S007,Discontinued
+P00726,NovaTech Furniture Model 0726,home & kitchen,Furniture,GlowLab,11506.74,15824.97,S064,Active
+P00727,CorePlus Smartphones Model 0727,Electronics,Smartphones,Vivid,9558.78,14672.52,S044,Active
+P00728,NovaTech Education Model 0728,Books,Education,Vivid,8412.04,11228.11,S044,Active
+P00729,NovaTech Non-fiction Model 0729,Books,Non-fiction,NovaTech,24012.99,33483.17,S071,Active
+P00730,NovaTech Children Model 0730,Books,Children,HomeNest,7060.76,11351.33,S076,Active
+P00731,UrbanWeave Watches Model 0731,Fashion,Watches,ReadMore,15411.86,17889.77,S080,Active
+P00732,Everyday Haircare Model 0732,Beauty,Haircare,Aster,9094.44,15756.9,S042,Active
+P00733,Aster Personal Care Model 0733,Beauty,Personal Care,HomeNest,163.05,267.76,S017,Active
+P00734,Aster Cookware Model 0734,Home & Kitchen,Cookware,Vivid,5997.3,10475.44,S067,Active
+P00735,UrbanWeave Kitchen Appliances Model 0735,Home & Kitchen,Kitchen Appliances,GlowLab,6178.59,11310.51,S039,Active
+P00736,Everyday Non-fiction Model 0736,Books,Non-fiction,Vivid,13116.0,22413.23,S048,Active
+P00737,UrbanWeave Stationery Model 0737,Books,Stationery,Everyday,5654.99,7185.31,S079,Active
+P00738,Vivid Stationery Model 0738,Books,Stationery,UrbanWeave,17935.43,23392.53,S041,Active
+P00739,NovaTech Watches Model 0739,Fashion,Watches,HomeNest,10724.28,18873.3,S022,Active
+P00740,UrbanWeave Sportswear Model 0740,Sports,Sportswear,Aster,19321.42,25134.98,S006,Discontinued
+P00741,FitPeak Home Decor Model 0741,Home & Kitchen,Home Decor,CorePlus,10953.14,13623.29,S023,Active
+P00742,UrbanWeave Men Clothing Model 0742,Fashion,Men Clothing,GlowLab,4616.52,6115.37,S014,Active
+P00743,Everyday Accessories Model 0743,electronics,Accessories,HomeNest,21331.21,34447.01,S075,Active
+P00744,ReadMore Women Clothing Model 0744,fashion,Women Clothing,HomeNest,12976.79,20575.74,S056,Active
+P00745,Everyday Fitness Model 0745,Sports,Fitness,ReadMore,21137.22,28915.71,S074,Active
+P00746,Everyday Cameras Model 0746,Electronics,Cameras,UrbanWeave,10808.75,17137.64,S067,Active
+P00747,UrbanWeave Fitness Model 0747,Sports,Fitness,Aster,3893.17,6342.63,S040,Active
+P00748,HomeNest Cookware Model 0748,Home & Kitchen,Cookware,Everyday,3226.43,4627.32,S059,Active
+P00749,ReadMore Laptops Model 0749,Electronics,Laptops,FitPeak,1707.26,2511.6,S071,Active
+P00750,Aster Bags Model 0750,Fashion,Bags,Everyday,1591.01,2515.71,S058,Active
+P00751,GlowLab Fitness Model 0751,Sports,Fitness,Everyday,18756.15,24003.91,S041,Active
+P00752,FitPeak Sportswear Model 0752,Sports,Sportswear,FitPeak,518.51,814.02,S046,Active
+P00753,NovaTech Skincare Model 0753,Beauty,Skincare,Everyday,8254.09,13560.8,S011,Active
+P00754,ReadMore Accessories Model 0754,Sports,Accessories,ReadMore,14775.98,21788.19,S044,Active
+P00755,GlowLab Sportswear Model 0755,Sports,Sportswear,Everyday,960.77,1613.07,S065,Active
+P00756,HomeNest Skincare Model 0756,Beauty,Skincare,HomeNest,13151.8,24237.98,S060,Active
+P00757,Vivid Haircare Model 0757,Beauty,Haircare,HomeNest,21502.02,38307.59,S007,Active
+P00758,Aster Men Clothing Model 0758,Fashion,Men Clothing,UrbanWeave,11587.21,20298.54,S020,Active
+P00759,HomeNest Stationery Model 0759,Books,Stationery,Aster,5822.73,7111.71,S031,Active
+P00760,FitPeak Smartphones Model 0760,Electronics,Smartphones,UrbanWeave,16673.49,26864.59,S075,Active
+P00761,CorePlus Skincare Model 0761,Beauty,Skincare,Vivid,14897.86,24069.23,S020,Active
+P00762,CorePlus Haircare Model 0762,Beauty,Haircare,HomeNest,8122.0,12805.62,S038,Active
+P00763,NovaTech Sportswear Model 0763,Sports,Sportswear,FitPeak,15861.66,25399.93,S056,Active
+P00764,CorePlus Accessories Model 0764,Sports,Accessories,CorePlus,4688.41,5737.56,S055,Active
+P00765,CorePlus Stationery Model 0765,Books,Stationery,GlowLab,13140.9,18573.93,S070,Active
+P00766,UrbanWeave Makeup Model 0766,Beauty,Makeup,NovaTech,5276.79,7111.69,S064,Active
+P00767,NovaTech Stationery Model 0767,Books,Stationery,ReadMore,13225.17,20260.36,S077,Active
+P00768,CorePlus Cookware Model 0768,Home & Kitchen,Cookware,CorePlus,22438.67,40717.53,S065,Active
+P00769,GlowLab Home Decor Model 0769,Home & Kitchen,Home Decor,Everyday,6787.7,8168.98,S047,Active
+P00770,FitPeak Haircare Model 0770,Beauty,Haircare,HomeNest,12319.03,19732.03,S069,Active
+P00771,Everyday Home Decor Model 0771,Home & Kitchen,Home Decor,GlowLab,4361.54,7870.4,S044,Active
+P00772,HomeNest Stationery Model 0772,Books,Stationery,Aster,22707.28,38907.92,S065,Active
+P00773,ReadMore Women Clothing Model 0773,Fashion,Women Clothing,Aster,4825.22,6973.26,S012,Active
+P00774,CorePlus Audio Model 0774,Electronics,Audio,Vivid,1319.53,2160.36,S049,Active
+P00775,HomeNest Haircare Model 0775,Beauty,Haircare,Vivid,1911.98,2858.61,S013,Active
+P00776,CorePlus Outdoor Model 0776,Sports,Outdoor,HomeNest,13212.31,19485.97,S002,Active
+P00777,HomeNest Accessories Model 0777,Sports,Accessories,Everyday,5375.2,8425.41,S012,Active
+P00778,GlowLab Women Clothing Model 0778,Fashion,Women Clothing,CorePlus,10549.87,13968.15,S060,Active
+P00779,CorePlus Men Clothing Model 0779,Fashion,Men Clothing,NovaTech,21869.96,36616.88,S015,Active
+P00780,ReadMore Skincare Model 0780,Beauty,Skincare,HomeNest,14024.08,22574.85,S001,Active
+P00781,Everyday Smartphones Model 0781,Electronics,Smartphones,Everyday,12190.78,18141.74,S009,Active
+P00782,GlowLab Non-fiction Model 0782,Books,Non-fiction,GlowLab,19824.17,32968.5,S056,Active
+P00783,HomeNest Cycling Model 0783,Sports,Cycling,CorePlus,6529.62,8823.1,S007,Active
+P00784,Aster Furniture Model 0784,Home & Kitchen,Furniture,GlowLab,18814.38,30316.4,S041,Active
+P00785,ReadMore Fiction Model 0785,Books,Fiction,FitPeak,14870.29,23962.97,S020,Active
+P00786,ReadMore Sportswear Model 0786,Sports,Sportswear,FitPeak,22564.11,34568.71,S036,Active
+P00787,FitPeak Personal Care Model 0787,Beauty,Personal Care,Vivid,16171.05,20252.91,S046,Active
+P00788,FitPeak Non-fiction Model 0788,Books,Non-fiction,UrbanWeave,13937.31,22483.32,S001,Active
+P00789,Everyday Accessories Model 0789,Electronics,Accessories,NovaTech,15718.01,18403.34,S072,Active
+P00790,UrbanWeave Fragrance Model 0790,Beauty,Fragrance,Aster,1869.89,2590.21,S075,Active
+P00791,HomeNest Fragrance Model 0791,Beauty,Fragrance,HomeNest,11254.25,20661.7,S045,Active
+P00792,UrbanWeave Education Model 0792,Books,Education,Aster,7739.0,10250.75,S024,Active
+P00793,Everyday Footwear Model 0793,fashion,Footwear,Vivid,24689.48,36149.09,S061,Active
+P00794,FitPeak Stationery Model 0794,Books,Stationery,FitPeak,13842.99,23725.71,S011,Discontinued
+P00795,HomeNest Accessories Model 0795,Sports,Accessories,,3602.36,6048.06,S076,Active
+P00796,HomeNest Fiction Model 0796,Books,Fiction,FitPeak,7260.29,12912.89,S013,Active
+P00797,FitPeak Cameras Model 0797,Electronics,Cameras,ReadMore,1506.42,2097.64,S023,Active
+P00798,CorePlus Footwear Model 0798,Fashion,Footwear,CorePlus,8654.57,15868.24,S043,Active
+P00799,Vivid Personal Care Model 0799,Beauty,Personal Care,UrbanWeave,3060.33,3992.02,S046,Active
+P00800,FitPeak Smartphones Model 0800,Electronics,Smartphones,CorePlus,7984.9,10653.17,S033,Active
+P00801,Vivid Watches Model 0801,Fashion,Watches,GlowLab,12124.46,18100.27,S068,Active
+P00802,ReadMore Outdoor Model 0802,Sports,Outdoor,GlowLab,17301.51,29075.2,S023,Active
+P00803,UrbanWeave Cameras Model 0803,Electronics,Cameras,ReadMore,10998.53,12767.76,S069,Active
+P00804,Everyday Personal Care Model 0804,Beauty,Personal Care,GlowLab,23573.06,40845.86,S027,Active
+P00805,Vivid Haircare Model 0805,Beauty,Haircare,NovaTech,3298.0,3995.15,S035,Active
+P00806,UrbanWeave Personal Care Model 0806,Beauty,Personal Care,NovaTech,12486.81,19151.99,S016,Active
+P00807,ReadMore Outdoor Model 0807,Sports,Outdoor,Everyday,6711.5,11513.08,S005,Active
+P00808,FitPeak Smartphones Model 0808,Electronics,Smartphones,UrbanWeave,10143.21,17481.76,S008,Discontinued
+P00809,NovaTech Haircare Model 0809,Beauty,Haircare,NovaTech,7342.71,9523.94,S041,Active
+P00810,Aster Fragrance Model 0810,Beauty,Fragrance,GlowLab,7346.23,9400.25,S051,Active
+P00811,NovaTech Education Model 0811,Books,Education,NovaTech,23433.81,27832.48,S002,Active
+P00812,GlowLab Home Decor Model 0812,Home & Kitchen,Home Decor,NovaTech,23631.92,32263.08,S046,Active
+P00813,HomeNest Cameras Model 0813,electronics,Cameras,CorePlus,24460.38,28256.68,S040,Active
+P00814,HomeNest Education Model 0814,Books,Education,UrbanWeave,3840.45,6722.24,S020,Active
+P00815,ReadMore Accessories Model 0815,Electronics,Accessories,CorePlus,18842.81,28431.69,S024,Active
+P00816,NovaTech Home Decor Model 0816,Home & Kitchen,Home Decor,CorePlus,398.34,697.32,S061,Active
+P00817,ReadMore Makeup Model 0817,Beauty,Makeup,Everyday,16718.44,23923.78,S038,Active
+P00818,NovaTech Accessories Model 0818,Electronics,Accessories,CorePlus,11449.69,15688.22,S051,Active
+P00819,ReadMore Women Clothing Model 0819,Fashion,Women Clothing,Aster,3158.85,4648.73,S030,Active
+P00820,GlowLab Audio Model 0820,Electronics,Audio,ReadMore,9287.07,12632.97,S072,Active
+P00821,Everyday Bags Model 0821,Fashion,Bags,FitPeak,7708.86,9967.55,S063,Active
+P00822,Aster Children Model 0822,Books,Children,FitPeak,15601.57,25229.85,S010,Active
+P00823,FitPeak Accessories Model 0823,Electronics,Accessories,GlowLab,13442.98,19843.69,S029,Active
+P00824,Everyday Kitchen Appliances Model 0824,Home & Kitchen,Kitchen Appliances,NovaTech,12876.7,23623.78,S057,Active
+P00825,GlowLab Sportswear Model 0825,sports,Sportswear,Aster,19817.35,28732.14,S058,Discontinued
+P00826,Vivid Kitchen Appliances Model 0826,Home & Kitchen,Kitchen Appliances,UrbanWeave,3800.83,4681.57,S008,Active
+P00827,NovaTech Cycling Model 0827,Sports,Cycling,Vivid,11912.27,13444.34,S063,Active
+P00828,Aster Fragrance Model 0828,Beauty,Fragrance,CorePlus,562.31,897.7,S017,Active
+P00829,Everyday Cookware Model 0829,Home & Kitchen,Cookware,FitPeak,15941.5,21942.98,S057,Active
+P00830,Vivid Sportswear Model 0830,Sports,Sportswear,NovaTech,16074.87,20877.9,S008,Active
+P00831,FitPeak Bedding Model 0831,Home & Kitchen,Bedding,CorePlus,9022.68,14892.38,S061,Active
+P00832,HomeNest Kitchen Appliances Model 0832,Home & Kitchen,Kitchen Appliances,FitPeak,21896.61,24693.21,S016,Active
+P00833,Vivid Cookware Model 0833,Home & Kitchen,Cookware,Everyday,20829.04,33839.17,S073,Active
+P00834,NovaTech Non-fiction Model 0834,Books,Non-fiction,NovaTech,23067.08,40639.17,S004,Active
+P00835,Vivid Sportswear Model 0835,Sports,Sportswear,GlowLab,4865.53,6510.91,S030,Active
+P00836,FitPeak Laptops Model 0836,Electronics,Laptops,UrbanWeave,9048.52,10935.48,S077,Active
+P00837,Aster Accessories Model 0837,Sports,Accessories,GlowLab,21961.04,34309.8,S009,Active
+P00838,Aster Haircare Model 0838,beauty,Haircare,GlowLab,21710.06,27058.94,S052,Active
+P00839,CorePlus Women Clothing Model 0839,Fashion,Women Clothing,FitPeak,24031.59,28117.5,S036,Discontinued
+P00840,FitPeak Sportswear Model 0840,Sports,Sportswear,Vivid,2203.12,3598.45,S034,Active
+P00841,CorePlus Personal Care Model 0841,Beauty,Personal Care,CorePlus,15294.67,27926.29,S013,Active
+P00842,Everyday Men Clothing Model 0842,Fashion,Men Clothing,FitPeak,18732.14,31808.65,S074,Active
+P00843,Everyday Smartphones Model 0843,Electronics,Smartphones,Vivid,2601.62,3086.77,S017,Active
+P00844,UrbanWeave Smartphones Model 0844,Electronics,Smartphones,Everyday,18857.05,27093.86,S020,Active
+P00845,NovaTech Fitness Model 0845,Sports,Fitness,CorePlus,20012.02,24903.11,S034,Active
+P00846,Vivid Bags Model 0846,Fashion,Bags,UrbanWeave,23036.76,34387.34,S074,Active
+P00847,ReadMore Non-fiction Model 0847,Books,Non-fiction,Aster,13201.01,15204.13,S048,Active
+P00848,FitPeak Accessories Model 0848,Sports,Accessories,FitPeak,22127.25,32197.35,S006,Active
+P00849,ReadMore Watches Model 0849,Fashion,Watches,Everyday,19989.95,26599.42,S008,Active
+P00850,FitPeak Cycling Model 0850,sports,Cycling,HomeNest,6589.11,10059.19,S042,Active
+P00851,GlowLab Children Model 0851,Books,Children,CorePlus,17730.32,21019.89,S016,Active
+P00852,HomeNest Non-fiction Model 0852,Books,Non-fiction,CorePlus,19723.26,35486.77,S015,Active
+P00853,HomeNest Footwear Model 0853,Fashion,Footwear,ReadMore,12392.98,22314.14,S025,Active
+P00854,ReadMore Cookware Model 0854,Home & Kitchen,Cookware,ReadMore,13701.24,16224.05,S074,Active
+P00855,NovaTech Outdoor Model 0855,Sports,Outdoor,FitPeak,14258.61,18429.07,S053,Active
+P00856,NovaTech Stationery Model 0856,Books,Stationery,Everyday,17097.83,25943.92,S070,Active
+P00857,NovaTech Fragrance Model 0857,Beauty,Fragrance,,7398.85,11127.15,S073,Active
+P00858,Vivid Watches Model 0858,Fashion,Watches,Aster,7298.14,8535.72,S001,Active
+P00859,HomeNest Cycling Model 0859,Sports,Cycling,GlowLab,11883.29,19661.6,S069,Active
+P00860,FitPeak Smartphones Model 0860,Electronics,Smartphones,Vivid,22095.43,37437.34,S064,Active
+P00861,CorePlus Women Clothing Model 0861,Fashion,Women Clothing,CorePlus,7532.76,12534.43,S007,Active
+P00862,CorePlus Cookware Model 0862,Home & Kitchen,Cookware,Aster,5930.96,7730.71,S035,Active
+P00863,HomeNest Stationery Model 0863,books,Stationery,Vivid,8466.17,14558.35,S070,Active
+P00864,ReadMore Haircare Model 0864,Beauty,Haircare,GlowLab,5022.75,6209.63,S043,Active
+P00865,UrbanWeave Accessories Model 0865,Electronics,Accessories,NovaTech,11216.45,14089.38,S008,Active
+P00866,HomeNest Sportswear Model 0866,Sports,Sportswear,CorePlus,7417.97,12823.66,S024,Active
+P00867,CorePlus Fiction Model 0867,Books,Fiction,CorePlus,3910.35,4805.03,S038,Active
+P00868,NovaTech Kitchen Appliances Model 0868,Home & Kitchen,Kitchen Appliances,Vivid,16268.01,21152.86,S032,Active
+P00869,NovaTech Cameras Model 0869,Electronics,Cameras,FitPeak,20601.41,31609.84,S024,Active
+P00870,Aster Outdoor Model 0870,Sports,Outdoor,FitPeak,23038.3,39708.64,S014,Active
+P00871,ReadMore Skincare Model 0871,Beauty,Skincare,Aster,22053.62,35509.82,S063,Active
+P00872,Everyday Bags Model 0872,Fashion,Bags,NovaTech,10592.67,12238.01,S035,Active
+P00873,HomeNest Furniture Model 0873,home & kitchen,Furniture,CorePlus,2934.91,5217.08,S038,Active
+P00874,CorePlus Outdoor Model 0874,Sports,Outdoor,FitPeak,17873.59,30503.88,S031,Active
+P00875,UrbanWeave Laptops Model 0875,Electronics,Laptops,ReadMore,8154.67,10953.98,S062,Active
+P00876,HomeNest Personal Care Model 0876,Beauty,Personal Care,NovaTech,22160.72,32444.19,S022,Active
+P00877,GlowLab Cookware Model 0877,Home & Kitchen,Cookware,NovaTech,20033.81,23763.89,S032,Active
+P00878,Vivid Women Clothing Model 0878,fashion,Women Clothing,UrbanWeave,15747.11,24631.72,S053,Active
+P00879,Everyday Makeup Model 0879,Beauty,Makeup,Everyday,5636.08,8072.73,S032,Active
+P00880,FitPeak Fitness Model 0880,Sports,Fitness,GlowLab,17581.4,24328.54,S030,Active
+P00881,Everyday Cameras Model 0881,Electronics,Cameras,ReadMore,3887.82,5499.81,S054,Discontinued
+P00882,Everyday Fiction Model 0882,Books,Fiction,UrbanWeave,15509.92,22138.06,S039,Active
+P00883,Vivid Education Model 0883,Books,Education,UrbanWeave,11202.91,13312.84,S054,Active
+P00884,Everyday Haircare Model 0884,Beauty,Haircare,Everyday,2837.37,4410.18,S073,Active
+P00885,FitPeak Education Model 0885,Books,Education,CorePlus,2698.01,3093.1,S076,Active
+P00886,UrbanWeave Laptops Model 0886,Electronics,Laptops,ReadMore,14635.28,16396.11,S041,Active
+P00887,Vivid Makeup Model 0887,Beauty,Makeup,Aster,10362.92,17028.21,S008,Active
+P00888,FitPeak Outdoor Model 0888,sports,Outdoor,FitPeak,12672.36,16264.4,S022,Active
+P00889,Aster Children Model 0889,books,Children,HomeNest,6448.16,10637.49,S010,Active
+P00890,NovaTech Sportswear Model 0890,Sports,Sportswear,NovaTech,6032.79,10300.87,S002,Active
+P00891,Aster Makeup Model 0891,Beauty,Makeup,UrbanWeave,22668.58,32827.19,S030,Active
+P00892,Vivid Watches Model 0892,fashion,Watches,Aster,4597.9,7468.52,S052,Active
+P00893,FitPeak Children Model 0893,Books,Children,UrbanWeave,22505.5,25274.79,S003,Active
+P00894,Everyday Audio Model 0894,Electronics,Audio,ReadMore,4169.98,5886.08,S016,Active
+P00895,Vivid Men Clothing Model 0895,Fashion,Men Clothing,UrbanWeave,3714.84,5883.61,S025,Active
+P00896,FitPeak Accessories Model 0896,Electronics,Accessories,ReadMore,21524.63,28683.28,S079,Active
+P00897,GlowLab Personal Care Model 0897,Beauty,Personal Care,GlowLab,9020.25,16417.01,S041,Active
+P00898,ReadMore Accessories Model 0898,Sports,Accessories,CorePlus,23184.86,38789.93,S077,Active
+P00899,ReadMore Bags Model 0899,Fashion,Bags,Vivid,766.9,1318.1,S021,Active
+P00900,Everyday Men Clothing Model 0900,Fashion,Men Clothing,HomeNest,10253.84,18854.55,S031,Active
+P00901,FitPeak Home Decor Model 0901,Home & Kitchen,Home Decor,CorePlus,14177.0,24947.51,S059,Active
+P00902,HomeNest Cycling Model 0902,Sports,Cycling,CorePlus,17293.67,24183.34,S046,Active
+P00903,CorePlus Cameras Model 0903,Electronics,Cameras,Vivid,7816.12,14369.5,S003,Active
+P00904,NovaTech Smartphones Model 0904,Electronics,Smartphones,HomeNest,21455.92,34940.81,S017,Active
+P00905,Aster Fitness Model 0905,Sports,Fitness,Everyday,12494.62,22405.97,S066,Active
+P00906,Everyday Home Decor Model 0906,Home & Kitchen,Home Decor,Vivid,19986.46,26664.35,S034,Active
+P00907,UrbanWeave Accessories Model 0907,Sports,Accessories,CorePlus,6086.44,10605.75,S078,Active
+P00908,Everyday Outdoor Model 0908,sports,Outdoor,HomeNest,16975.39,27565.15,S006,Active
+P00909,HomeNest Women Clothing Model 0909,Fashion,Women Clothing,FitPeak,9217.58,14471.39,S059,Active
+P00910,Everyday Cycling Model 0910,Sports,Cycling,Aster,1819.88,3117.54,S006,Active
+P00911,HomeNest Smartphones Model 0911,Electronics,Smartphones,UrbanWeave,11144.61,19227.09,S053,Active
+P00912,GlowLab Education Model 0912,Books,Education,,4652.43,7013.66,S059,Active
+P00913,NovaTech Watches Model 0913,Fashion,Watches,GlowLab,20908.31,35889.8,S039,Active
+P00914,CorePlus Home Decor Model 0914,Home & Kitchen,Home Decor,UrbanWeave,19206.19,30790.51,S034,Active
+P00915,Everyday Women Clothing Model 0915,Fashion,,Everyday,23067.69,38673.0,S011,Active
+P00916,FitPeak Home Decor Model 0916,Home & Kitchen,Home Decor,Vivid,18106.53,32972.55,S036,Active
+P00917,Vivid Cameras Model 0917,Electronics,Cameras,Vivid,21897.16,28528.66,S037,Active
+P00918,Vivid Stationery Model 0918,Books,Stationery,CorePlus,12818.16,15291.44,S019,Active
+P00919,CorePlus Children Model 0919,Books,Children,Everyday,154.02,174.72,S065,Active
+P00920,GlowLab Fitness Model 0920,Sports,Fitness,Aster,3024.97,4641.4,S078,Active
+P00921,GlowLab Footwear Model 0921,Fashion,Footwear,Vivid,9842.24,18139.43,S075,Active
+P00922,Aster Fiction Model 0922,Books,Fiction,UrbanWeave,22761.66,38452.64,S050,Discontinued
+P00923,UrbanWeave Stationery Model 0923,Books,Stationery,Aster,23569.44,34425.48,S014,Active
+P00924,NovaTech Fragrance Model 0924,Beauty,Fragrance,UrbanWeave,24241.25,32744.13,S068,Active
+P00925,CorePlus Furniture Model 0925,Home & Kitchen,Furniture,CorePlus,12884.43,15190.76,S028,Active
+P00926,Aster Cameras Model 0926,Electronics,Cameras,CorePlus,2456.28,3600.33,S021,Active
+P00927,NovaTech Accessories Model 0927,Sports,Accessories,CorePlus,22086.56,34893.16,S034,Active
+P00928,FitPeak Bedding Model 0928,Home & Kitchen,Bedding,FitPeak,10295.3,14129.14,S018,Active
+P00929,UrbanWeave Furniture Model 0929,Home & Kitchen,Furniture,Everyday,8095.58,12201.21,S024,Active
+P00930,ReadMore Fitness Model 0930,Sports,Fitness,FitPeak,5729.32,9111.23,S067,Discontinued
+P00931,Everyday Kitchen Appliances Model 0931,Home & Kitchen,Kitchen Appliances,CorePlus,13839.55,24197.65,S002,Active
+P00932,CorePlus Haircare Model 0932,Beauty,Haircare,FitPeak,8841.24,11857.65,S053,Active
+P00933,ReadMore Audio Model 0933,Electronics,Audio,FitPeak,18909.86,28945.53,S061,Active
+P00934,FitPeak Footwear Model 0934,Fashion,Footwear,GlowLab,11966.05,20173.72,S006,Active
+P00935,GlowLab Smartphones Model 0935,Electronics,Smartphones,NovaTech,15754.66,28627.59,S074,Active
+P00936,GlowLab Watches Model 0936,Fashion,Watches,HomeNest,8496.98,14407.52,S079,Active
+P00937,FitPeak Cameras Model 0937,electronics,Cameras,ReadMore,13320.91,20160.85,S061,Active
+P00938,UrbanWeave Cookware Model 0938,Home & Kitchen,Cookware,UrbanWeave,17970.68,21213.65,S080,Active
+P00939,UrbanWeave Fitness Model 0939,Sports,Fitness,ReadMore,12117.49,20458.11,S076,Active
+P00940,FitPeak Haircare Model 0940,Beauty,Haircare,Everyday,18200.03,31900.9,S066,Active
+P00941,Everyday Fiction Model 0941,Books,Fiction,UrbanWeave,16499.85,21377.55,S078,Active
+P00942,HomeNest Haircare Model 0942,Beauty,Haircare,Everyday,10586.63,19068.03,S054,Discontinued
+P00943,NovaTech Sportswear Model 0943,Sports,Sportswear,,9274.19,12328.94,S054,Discontinued
+P00944,CorePlus Fragrance Model 0944,Beauty,Fragrance,NovaTech,13042.17,16355.44,S008,Active
+P00945,GlowLab Cameras Model 0945,Electronics,Cameras,UrbanWeave,18207.17,25752.68,S059,Active
+P00946,GlowLab Children Model 0946,Books,Children,FitPeak,10555.37,18475.59,S063,Active
+P00947,Aster Stationery Model 0947,Books,Stationery,Vivid,17718.28,23811.45,S046,Active
+P00948,CorePlus Home Decor Model 0948,Home & Kitchen,Home Decor,GlowLab,3642.89,5310.05,S016,Active
+P00949,Everyday Fiction Model 0949,Books,Fiction,Aster,24868.67,34468.61,S055,Active
+P00950,HomeNest Furniture Model 0950,Home & Kitchen,Furniture,FitPeak,21080.4,29393.68,S030,Active
+P00951,CorePlus Personal Care Model 0951,Beauty,Personal Care,HomeNest,24918.31,42467.81,S015,Active
+P00952,CorePlus Laptops Model 0952,Electronics,Laptops,NovaTech,1988.12,2608.42,S023,Active
+P00953,Aster Fitness Model 0953,Sports,Fitness,Vivid,1699.23,2600.06,S034,Active
+P00954,NovaTech Outdoor Model 0954,Sports,Outdoor,FitPeak,13811.54,19604.0,S076,Active
+P00955,CorePlus Smartphones Model 0955,Electronics,Smartphones,HomeNest,21572.53,31086.74,S064,Active
+P00956,UrbanWeave Outdoor Model 0956,Sports,Outdoor,GlowLab,8255.24,11030.37,S059,Active
+P00957,UrbanWeave Fragrance Model 0957,Beauty,Fragrance,FitPeak,9987.07,11387.13,S066,Active
+P00958,CorePlus Bags Model 0958,Fashion,Bags,HomeNest,11574.03,18701.22,S036,Active
+P00959,FitPeak Cycling Model 0959,Sports,Cycling,Vivid,11266.18,12761.63,S003,Active
+P00960,UrbanWeave Bags Model 0960,Fashion,Bags,GlowLab,22333.42,32252.32,S006,Active
+P00961,Everyday Sportswear Model 0961,Sports,Sportswear,UrbanWeave,16611.78,21835.09,S071,Active
+P00962,NovaTech Women Clothing Model 0962,Fashion,Women Clothing,UrbanWeave,10728.04,16126.27,S026,Active
+P00963,NovaTech Outdoor Model 0963,Sports,Outdoor,Aster,8568.02,13168.9,S069,Active
+P00964,UrbanWeave Education Model 0964,Books,Education,Aster,17203.98,27204.96,S039,Active
+P00965,CorePlus Cameras Model 0965,Electronics,Cameras,ReadMore,21777.81,37483.02,S060,Active
+P00966,GlowLab Home Decor Model 0966,Home & Kitchen,Home Decor,NovaTech,10394.29,11891.94,S028,Active
+P00967,NovaTech Sportswear Model 0967,Sports,Sportswear,UrbanWeave,10702.29,16876.28,S003,Active
+P00968,HomeNest Laptops Model 0968,Electronics,Laptops,Everyday,13357.87,20130.39,S061,Active
+P00969,UrbanWeave Footwear Model 0969,Fashion,Footwear,GlowLab,1385.03,2119.32,S069,Active
+P00970,NovaTech Footwear Model 0970,Fashion,Footwear,UrbanWeave,19509.0,30092.99,S032,Active
+P00971,ReadMore Fragrance Model 0971,Beauty,Fragrance,FitPeak,5415.05,8567.25,S036,Active
+P00972,UrbanWeave Stationery Model 0972,Books,Stationery,GlowLab,7691.3,9483.44,S017,Active
+P00973,NovaTech Accessories Model 0973,Electronics,Accessories,UrbanWeave,1822.48,3086.96,S071,Active
+P00974,FitPeak Watches Model 0974,Fashion,Watches,HomeNest,23253.66,31397.11,S036,Active
+P00975,HomeNest Fitness Model 0975,Sports,Fitness,Vivid,4023.03,4706.49,S029,Active
+P00976,Everyday Footwear Model 0976,Fashion,Footwear,ReadMore,15012.77,19914.94,S076,Active
+P00977,UrbanWeave Haircare Model 0977,Beauty,Haircare,FitPeak,5461.08,7627.45,S047,Active
+P00978,FitPeak Watches Model 0978,Fashion,Watches,ReadMore,2177.59,2890.25,S054,Active
+P00979,Aster Fitness Model 0979,Sports,Fitness,CorePlus,20965.95,27298.56,S077,Active
+P00980,CorePlus Education Model 0980,Books,Education,FitPeak,17419.39,32086.01,S032,Active
+P00981,GlowLab Haircare Model 0981,Beauty,Haircare,FitPeak,7433.49,8338.37,S013,Active
+P00982,Aster Fragrance Model 0982,Beauty,Fragrance,GlowLab,1374.56,1603.04,S069,Active
+P00983,CorePlus Sportswear Model 0983,sports,,GlowLab,12404.54,15395.84,S005,Active
+P00984,FitPeak Accessories Model 0984,electronics,Accessories,FitPeak,12246.63,17087.87,S004,Active
+P00985,CorePlus Accessories Model 0985,Electronics,Accessories,FitPeak,3199.53,4208.74,S017,Active
+P00986,NovaTech Fitness Model 0986,Sports,Fitness,CorePlus,9448.57,13231.1,S054,Active
+P00987,UrbanWeave Stationery Model 0987,Books,Stationery,CorePlus,907.95,1120.66,S046,Active
+P00988,ReadMore Furniture Model 0988,Home & Kitchen,Furniture,Aster,15594.18,23645.8,S040,Active
+P00989,NovaTech Cycling Model 0989,Sports,Cycling,HomeNest,4064.28,6195.0,S005,Active
+P00990,Aster Accessories Model 0990,Electronics,Accessories,Vivid,14555.47,25311.91,S013,Active
+P00991,Aster Kitchen Appliances Model 0991,Home & Kitchen,Kitchen Appliances,Vivid,8924.83,13918.33,S069,Active
+P00992,FitPeak Cycling Model 0992,Sports,Cycling,NovaTech,15355.53,26384.7,S040,Active
+P00993,FitPeak Accessories Model 0993,Sports,Accessories,Vivid,19695.42,29153.06,S074,Active
+P00994,NovaTech Footwear Model 0994,Fashion,Footwear,Aster,12752.81,19211.76,S025,Active
+P00995,FitPeak Sportswear Model 0995,Sports,Sportswear,Aster,4269.97,4943.91,S064,Discontinued
+P00996,ReadMore Cameras Model 0996,Electronics,Cameras,GlowLab,9461.51,14330.62,S020,Active
+P00997,FitPeak Bags Model 0997,Fashion,Bags,FitPeak,16234.34,20806.0,S046,Active
+P00998,Vivid Sportswear Model 0998,Sports,Sportswear,Vivid,3951.59,6042.45,S066,Active
+P00999,HomeNest Cameras Model 0999,Electronics,Cameras,UrbanWeave,13778.69,20842.22,S032,Active
+P01000,Everyday Education Model 1000,books,Education,ReadMore,7946.34,12306.85,S021,Active

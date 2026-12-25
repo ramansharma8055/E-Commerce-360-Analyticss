@@ -1,0 +1,3 @@
+order_id,customer_id,order_date,order_status,sales_channel,campaign_name,shipping_city,shipping_state,shipping_fee,tax_amount,order_total,delivery_date,items_total,expected_total,exception_type,investigation_status
+O0000006,C010549,2025-04-25 22:03:38,Delivered,Organic Search,,Mumbai,Maharashtra,-50.0,1397.11,9158.84,2025-04-27,7761.73,9108.84,Negative shipping fee,Requires source verification
+O0000011,C011342,2024-03-06 01:49:38,Cancelled,Social Media,,Bhopal,Madhya Pradesh,0.0,6062.55,-100.0,,33680.82,39743.37,Negative order total,Requires source verification

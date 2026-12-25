@@ -1,0 +1,8 @@
+Dataset,Rows,Columns,Missing Values,Missing %,Duplicate Rows,Quality Score (%)
+Customers,15000,12,286,0.16,0,99.84
+Products,1000,9,13,0.14,0,99.86
+Orders,50000,12,56772,9.46,0,90.54
+Order Items,88472,7,0,0.0,0,100.0
+Payments,50000,7,250,0.07,0,99.93
+Returns,1954,6,19,0.16,0,99.84
+Campaigns,7,7,0,0.0,0,100.0

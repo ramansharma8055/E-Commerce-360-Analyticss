@@ -1,0 +1,2 @@
+order_item_id,order_id,product_id,quantity,unit_price,discount_pct,line_total,implied_discount
+OI000000401,O0000004,P00716,0,7830.06,0.1,14094.11,

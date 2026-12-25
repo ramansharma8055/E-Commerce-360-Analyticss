@@ -1,0 +1,61 @@
+file_name,column_name,description,suggested_type
+customers.csv,customer_id,Unique customer key; primary key in customers.,VARCHAR/INT as appropriate
+customers.csv,first_name,Customer first name (synthetic).,VARCHAR/INT as appropriate
+customers.csv,last_name,Customer last name (synthetic).,VARCHAR/INT as appropriate
+customers.csv,email,Customer email; validate format and uniqueness.,VARCHAR/INT as appropriate
+customers.csv,phone,Indian-style contact number; may be missing or malformed.,VARCHAR/INT as appropriate
+customers.csv,gender,Self-reported category; may be missing.,VARCHAR/INT as appropriate
+customers.csv,date_of_birth,Date of birth; use to derive age bands only if appropriate.,DATE/DATETIME
+customers.csv,city,Customer city; casing inconsistencies are intentionally present.,VARCHAR/INT as appropriate
+customers.csv,state,Customer state/UT; casing inconsistencies are intentionally present.,VARCHAR/INT as appropriate
+customers.csv,region,Broad sales region.,VARCHAR/INT as appropriate
+customers.csv,signup_date,Date customer registered.,DATE/DATETIME
+customers.csv,customer_segment,"Assigned segment: New, Regular, Loyal or VIP.",VARCHAR/INT as appropriate
+products.csv,product_id,Unique product key; primary key in products.,VARCHAR/INT as appropriate
+products.csv,product_name,Synthetic product display name.,VARCHAR/INT as appropriate
+products.csv,category,Top-level product category; some casing inconsistencies.,VARCHAR/INT as appropriate
+products.csv,subcategory,Product subcategory; may be missing.,VARCHAR/INT as appropriate
+products.csv,brand,Product brand; may be missing.,VARCHAR/INT as appropriate
+products.csv,unit_cost,"Estimated cost to business per unit, INR.","DECIMAL(12,2)"
+products.csv,list_price,"Listed selling price per unit, INR.","DECIMAL(12,2)"
+products.csv,supplier_id,Synthetic supplier identifier.,VARCHAR/INT as appropriate
+products.csv,product_status,Active or Discontinued.,VARCHAR/INT as appropriate
+orders.csv,order_id,Unique order key; primary key in orders.,VARCHAR/INT as appropriate
+orders.csv,customer_id,Customer foreign key to customers.customer_id.,VARCHAR/INT as appropriate
+orders.csv,order_date,Order timestamp.,DATE/DATETIME
+orders.csv,order_status,Order lifecycle status.,VARCHAR/INT as appropriate
+orders.csv,sales_channel,Acquisition/order channel; may be missing or inconsistent in casing.,VARCHAR/INT as appropriate
+orders.csv,campaign_name,Campaign name or None; may be missing.,VARCHAR/INT as appropriate
+orders.csv,shipping_city,Destination city.,VARCHAR/INT as appropriate
+orders.csv,shipping_state,Destination state.,VARCHAR/INT as appropriate
+orders.csv,shipping_fee,"Shipping charge, INR; one planted negative value.","DECIMAL(12,2)"
+orders.csv,tax_amount,"Tax charged, INR.","DECIMAL(12,2)"
+orders.csv,order_total,"Final order amount including shipping and tax, INR; one planted invalid negative.","DECIMAL(12,2)"
+orders.csv,delivery_date,Delivery date for delivered orders; blanks also occur.,DATE/DATETIME
+order_items.csv,order_item_id,Unique order-line key; primary key in order_items.,VARCHAR/INT as appropriate
+order_items.csv,order_id,Order foreign key to orders.order_id.,VARCHAR/INT as appropriate
+order_items.csv,product_id,Product foreign key to products.product_id.,VARCHAR/INT as appropriate
+order_items.csv,quantity,Units purchased; one planted zero value.,VARCHAR/INT as appropriate
+order_items.csv,unit_price,"Selling price per unit before discount, INR.","DECIMAL(12,2)"
+order_items.csv,discount_pct,Discount fraction from 0 to 1; one planted value exceeds 1.,VARCHAR/INT as appropriate
+order_items.csv,line_total,"Line amount after discount, INR.","DECIMAL(12,2)"
+payments.csv,payment_id,Unique payment key; primary key in payments.,VARCHAR/INT as appropriate
+payments.csv,order_id,Order foreign key to orders.order_id.,VARCHAR/INT as appropriate
+payments.csv,payment_date,Date payment was attempted.,DATE/DATETIME
+payments.csv,payment_method,"UPI, card, net banking, COD or wallet.",VARCHAR/INT as appropriate
+payments.csv,payment_status,"Successful, Failed or Refunded.",VARCHAR/INT as appropriate
+payments.csv,amount,"Payment amount, INR.","DECIMAL(12,2)"
+payments.csv,transaction_reference,Synthetic transaction reference; may be missing.,VARCHAR/INT as appropriate
+returns.csv,return_id,Unique return key; primary key in returns.,VARCHAR/INT as appropriate
+returns.csv,order_id,Order foreign key to orders.order_id.,VARCHAR/INT as appropriate
+returns.csv,return_date,Date return was initiated.,DATE/DATETIME
+returns.csv,return_reason,Reason for return; may be missing.,VARCHAR/INT as appropriate
+returns.csv,refund_amount,"Refund amount, INR.","DECIMAL(12,2)"
+returns.csv,return_status,"Approved, Completed, Pending or Rejected.",VARCHAR/INT as appropriate
+marketing_campaigns.csv,campaign_id,Unique campaign key; primary key in marketing_campaigns.,VARCHAR/INT as appropriate
+marketing_campaigns.csv,campaign_name,Campaign label; join to orders.campaign_name after standardising values.,VARCHAR/INT as appropriate
+marketing_campaigns.csv,channel,Primary campaign channel.,VARCHAR/INT as appropriate
+marketing_campaigns.csv,start_date,Campaign start date.,DATE/DATETIME
+marketing_campaigns.csv,end_date,Campaign end date.,DATE/DATETIME
+marketing_campaigns.csv,marketing_spend,"Campaign cost, INR.","DECIMAL(12,2)"
+marketing_campaigns.csv,target_audience,Intended audience.,VARCHAR/INT as appropriate

@@ -1,0 +1,8 @@
+campaign_id,campaign_name,channel,start_date,end_date,marketing_spend,target_audience
+CAM001,Festive Mega Sale,Social Media,2024-01-01,2024-02-15,358495.31,New Customers
+CAM002,Summer Refresh,Affiliate,2024-04-30,2024-06-14,248731.55,Returning Customers
+CAM003,Back to College,Email,2024-08-28,2024-10-12,179057.81,Returning Customers
+CAM004,Monsoon Deals,Social Media,2024-12-26,2025-02-09,443495.44,VIP Customers
+CAM005,New Year Savings,Affiliate,2025-04-25,2025-06-09,210632.42,Returning Customers
+CAM006,Member Rewards,Email,2025-08-23,2025-10-07,318609.04,Returning Customers
+CAM007,Weekend Flash Sale,Paid Search,2025-12-21,2026-02-04,337400.4,VIP Customers
